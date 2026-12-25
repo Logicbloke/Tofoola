@@ -67,7 +67,7 @@ function rangeLabel(p) {
 // ---------- date maths (all in UTC calendar days) ----------
 const parseDate = (s) => { const [y, m, d] = s.split('-').map(Number); return new Date(Date.UTC(y, m - 1, d)); };
 const today = () => { const n = new Date(); return new Date(Date.UTC(n.getFullYear(), n.getMonth(), n.getDate())); };
-const isoLocalToday = () => { const n = new Date(); return [n.getFullYear(), String(n.getMonth() + 1).padStart(2, '0'), String(n.getDate()).padStart(2, '0')].join('-'); };
+const isoLocal = (yearsAhead = 0) => { const n = new Date(); n.setFullYear(n.getFullYear() + yearsAhead); return [n.getFullYear(), String(n.getMonth() + 1).padStart(2, '0'), String(n.getDate()).padStart(2, '0')].join('-'); };
 function addMonths(date, n) {
   const y = date.getUTCFullYear(), m = date.getUTCMonth() + n, d = date.getUTCDate();
   const last = new Date(Date.UTC(y, m + 1, 0)).getUTCDate();
@@ -100,6 +100,16 @@ function fmtAgeSub(a) {
   return unit('m', a.months) + ' · ' + unit('d', a.totalDays);
 }
 const phaseIndexFor = (months) => (months >= MAX_MONTHS ? -1 : PHASES.findIndex((p) => months >= p.start && months < p.end));
+// Where a child is today: not born yet (a due date), in a phase (cur), or past the last phase.
+function whereIs(child) {
+  const birth = parseDate(child.birth), now = today();
+  const daysLeft = Math.round((birth - now) / DAY);
+  const unborn = daysLeft > 0;
+  const age = unborn ? null : ageOf(birth, now);
+  const cur = unborn ? -1 : phaseIndexFor(age.months);
+  const home = unborn ? 0 : cur === -1 ? PHASES.length - 1 : cur;
+  return { birth, now, daysLeft, unborn, age, cur, home };
+}
 
 // ---------- rendering ----------
 const activeChild = () => state.children.find((c) => c.id === state.activeId) || state.children[0] || null;
@@ -131,22 +141,32 @@ function render() {
   $('app').hidden = !child;
   if (!child) return;
 
-  const birth = parseDate(child.birth), now = today();
-  const age = ageOf(birth, now);
-  const cur = phaseIndexFor(age.months);
-  const idx = viewIndex ?? (cur === -1 ? PHASES.length - 1 : cur);
+  const { birth, now, daysLeft, unborn, age, cur, home } = whereIs(child);
+  const idx = viewIndex ?? home;
   const p = PHASES[idx];
+  const beyond = !unborn && cur === -1;
 
   $('heroName').textContent = child.name;
-  $('heroAge').textContent = fmtAge(age);
-  $('heroSub').textContent = fmtAgeSub(age);
-  $('heroBorn').textContent = t('born', { date: fmtDate(birth) });
-  $('heroNote').hidden = cur !== -1;
-  $('heroNote').textContent = cur === -1 ? t('beyond', { name: child.name }) : '';
+  if (unborn) {
+    // countdown to the due date, with the pregnancy week when it is within 40 weeks
+    const parts = [];
+    if (daysLeft >= 7) parts.push(unit('w', Math.floor(daysLeft / 7)));
+    if (daysLeft % 7) parts.push(unit('d', daysLeft % 7));
+    $('heroAge').textContent = joinParts(parts);
+    const week = daysLeft <= 280 ? Math.min(40, Math.floor((280 - daysLeft) / 7) + 1) : null;
+    $('heroSub').textContent = t('untilDue') + (week ? ' · ' + t('pregWeek', { n: week }) : '');
+    $('heroBorn').textContent = t('due', { date: fmtDate(birth) });
+  } else {
+    $('heroAge').textContent = fmtAge(age);
+    $('heroSub').textContent = fmtAgeSub(age);
+    $('heroBorn').textContent = t('born', { date: fmtDate(birth) });
+  }
+  $('heroNote').hidden = !beyond;
+  $('heroNote').textContent = beyond ? t('beyond', { name: child.name }) : '';
 
   // timeline
   $('timeline').innerHTML = PHASES.map((ph, i) =>
-    '<button type="button" class="seg stage-' + ph.stage + (i === idx ? ' selected' : '') + (i === cur ? ' current' : '') + (cur !== -1 && i < cur || cur === -1 ? ' past' : '') +
+    '<button type="button" class="seg stage-' + ph.stage + (i === idx ? ' selected' : '') + (i === cur ? ' current' : '') + (beyond || (cur !== -1 && i < cur) ? ' past' : '') +
     '" data-idx="' + i + '" aria-label="' + esc(rangeLabel(ph)) + '" title="' + esc(rangeLabel(ph)) + '"' + (i === idx ? ' aria-current="true"' : '') + '></button>').join('');
   const sel = $('timeline').querySelector('.selected');
   if (sel) $('timeline').scrollTo({ left: sel.offsetLeft - $('timeline').clientWidth / 2 + sel.offsetWidth / 2, behavior: 'smooth' });
@@ -172,10 +192,10 @@ function render() {
     ? '<h2>' + esc(c.title) + '</h2><p class="summary">' + esc(c.summary) + '</p>' +
       DOMAINS.map((d) => '<section class="domain domain-' + d + '"><h3><span aria-hidden="true">' + ICONS[d] + '</span> ' + esc(UI[lang].domains[d]) + '</h3><p>' + esc(c[d]) + '</p></section>').join('')
     : '<p class="summary">…</p>';
-  $('phase').className = 'phase stage-' + p.stage;
+  $('phase').className = 'phase card stage-' + p.stage;
   $('phase').innerHTML =
     '<div class="phase-meta">' + status + '<span class="dates">' + esc(fmtDate(start)) + ' – ' + esc(fmtDate(lastDay)) + '</span></div>' + progress + body;
-  $('todayBtn').hidden = cur === -1 || idx === cur;
+  $('todayBtn').hidden = viewIndex === null;
 }
 
 async function loadContent() {
@@ -198,16 +218,13 @@ async function loadContent() {
 function step(delta) {
   const child = activeChild();
   if (!child) return;
-  const cur = phaseIndexFor(ageOf(parseDate(child.birth), today()).months);
-  const idx = viewIndex ?? (cur === -1 ? PHASES.length - 1 : cur);
-  const next = Math.min(PHASES.length - 1, Math.max(0, idx + delta));
-  viewIndex = next === cur ? null : next;
+  const { home } = whereIs(child);
+  const next = Math.min(PHASES.length - 1, Math.max(0, (viewIndex ?? home) + delta));
+  viewIndex = next === home ? null : next;
   render();
 }
 function goTo(i) {
-  const child = activeChild();
-  const cur = phaseIndexFor(ageOf(parseDate(child.birth), today()).months);
-  viewIndex = i === cur ? null : i;
+  viewIndex = i === whereIs(activeChild()).home ? null : i;
   render();
 }
 
@@ -217,7 +234,7 @@ function openDialog(child) {
   $('dialogTitle').textContent = child ? t('editChild', { name: child.name }) : t('addChild');
   $('childName').value = child ? child.name : '';
   $('childBirth').value = child ? child.birth : '';
-  $('childBirth').max = isoLocalToday();
+  $('childBirth').max = isoLocal(1); // up to a year ahead, for a due date
   $('childBirth').min = '1900-01-01';
   $('removeChild').hidden = !child;
   $('formError').hidden = true;
@@ -226,7 +243,7 @@ function openDialog(child) {
 function submitDialog(e) {
   e.preventDefault();
   const birth = $('childBirth').value;
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(birth) || birth > isoLocalToday() || birth < '1900-01-01' || isNaN(parseDate(birth))) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(birth) || birth > isoLocal(1) || birth < '1900-01-01' || isNaN(parseDate(birth))) {
     $('formError').textContent = t('invalidDate');
     $('formError').hidden = false;
     return;

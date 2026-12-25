@@ -5,6 +5,10 @@ developmental phase they are in, from birth to 25 years. Step forward and back t
 phases with the arrows (or swipe / arrow keys). Available in Arabic, English, Swedish,
 French and Spanish.
 
+- A date up to a year ahead is treated as a due date and shows a countdown.
+- Milestone ages follow the CDC milestone checklists (2 months to 5 years), the WHO motor
+  development windows, CDC's Positive Parenting Tips (6 to 17 years), CDC sleep guidance and
+  NIMH's "The Teen Brain"; links are in the app under "Sources".
 - No build step and no dependencies: plain HTML, CSS and ES modules, served by GitHub Pages.
 - Children's names and birth dates are stored only in the browser (`localStorage`).
 - Phase definitions: `js/phases.js`. UI strings: `js/i18n.js`. Phase texts: `content/<lang>.json`.

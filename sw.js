@@ -1,5 +1,5 @@
 // Offline support: precache the app shell, then serve cache-first and refresh in the background.
-const CACHE = 'tofoola-v1';
+const CACHE = 'tofoola-v2';
 const ASSETS = [
   './', 'index.html', 'manifest.webmanifest',
   'css/styles.css',
