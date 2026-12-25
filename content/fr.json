@@ -1,0 +1,299 @@
+{
+  "0": {
+    "title": "Nouveau-né : les premiers repères",
+    "summary": "Les premières semaines servent à se remettre de la naissance, à téter, à dormir et à faire connaissance. Le comportement relève surtout des réflexes, et bébé ne distingue pas encore le jour de la nuit.",
+    "motor": "Les mouvements sont saccadés et guidés par les réflexes : fouissement, succion, agrippement et sursaut. Bébé peut soulever brièvement la tête à plat ventre et garde le plus souvent les poings fermés.",
+    "cognitive": "Bébé voit le mieux à 20–30 cm environ, soit à peu près la distance de votre visage pendant la tétée ou le biberon. Bébé préfère les visages et les motifs très contrastés, et reconnaît votre voix et votre odeur.",
+    "language": "Bébé communique par les pleurs, différents selon la faim, l'inconfort ou la fatigue. Les bruits font sursauter bébé ou l'apaisent, et sa tête se tourne vers les voix familières.",
+    "social": "Bébé se calme dans les bras, quand on le berce et qu'on lui parle doucement. Les courts moments d'éveil calme sont les meilleurs pour échanger des regards.",
+    "tips": "Nourrissez bébé à la demande, multipliez les moments de peau à peau et proposez de courts temps à plat ventre sous surveillance. Couchez toujours bébé sur le dos pour dormir, et reposez-vous dès que vous le pouvez."
+  },
+  "1": {
+    "title": "Les premiers sourires",
+    "summary": "Bébé reste plus longtemps en éveil et commence à vous répondre. Le premier vrai sourire social apparaît généralement vers six semaines.",
+    "motor": "À plat ventre, bébé tient la tête relevée quelques secondes et bouge bras et jambes avec plus de fluidité. Les mains commencent à s'ouvrir plus souvent.",
+    "cognitive": "Bébé suit des yeux un visage ou un jouet sur une courte distance. Les habitudes commencent à être repérées : bébé s'agite par exemple à l'approche du repas.",
+    "language": "En plus des pleurs, bébé commence à gazouiller et à produire de douces voyelles. Bébé réagit aux bruits forts et écoute quand vous parlez.",
+    "social": "Bébé vous rend votre sourire et regarde votre visage avec intérêt. Les pleurs du soir culminent souvent entre six et huit semaines, puis s'atténuent.",
+    "tips": "Parlez, chantez et imitez les sons de bébé pour amorcer de petites conversations. Les soirées agitées sont fréquentes à cet âge ; porter bébé, le bercer et se relayer avec un autre adulte, cela aide."
+  },
+  "2": {
+    "title": "Gazouillis et découverte des mains",
+    "summary": "Bébé devient plus sociable et plus prévisible. Les sourires viennent facilement et les mains deviennent une découverte fascinante.",
+    "motor": "À plat ventre, bébé soulève la tête et le haut du buste, et donne de vigoureux coups de pied. Les mains s'ouvrent, se ferment et sont portées à la bouche.",
+    "cognitive": "Bébé vous regarde vous déplacer dans la pièce et observe ses propres mains. L'ennui se manifeste par des grognements quand rien ne change pendant un moment.",
+    "language": "Bébé gazouille, fait des « areuh » et répond à votre voix par des sons. Sa tête se tourne vers l'origine d'un bruit.",
+    "social": "Bébé sourit aux gens pour attirer l'attention et aime qu'on lui parle. Bébé commence à s'apaiser un court instant en suçant ses mains.",
+    "tips": "Proposez chaque jour du temps à plat ventre sur une surface ferme, avec des choses à regarder. Répondez aux sons de bébé comme si vous aviez une conversation."
+  },
+  "3": {
+    "title": "Des rires et des mains qui se tendent",
+    "summary": "Une période joyeuse et pleine de curiosité. Bébé rit, tient bien sa tête et commence à tendre la main vers ce qui l'intéresse.",
+    "motor": "Bébé tient sa tête droite sans soutien et se redresse sur les avant-bras. Bébé donne des coups de main vers les jouets et peut tenir celui qu'on lui place dans la main.",
+    "cognitive": "Bébé reconnaît de loin les personnes et les objets familiers. Les yeux et les mains travaillent ensemble : bébé regarde un jouet, puis tend la main pour l'attraper.",
+    "language": "Bébé glousse, rit aux éclats et babille avec expression. Bébé vous répond par des sons quand vous lui parlez.",
+    "social": "Bébé sourit spontanément, surtout aux personnes, et aime jouer. Des pleurs peuvent survenir quand le jeu s'arrête.",
+    "tips": "Donnez à bébé des objets sûrs, aux textures variées, à saisir et à porter à la bouche. Instaurez un rituel du coucher simple : les mêmes gestes calmes, dans le même ordre, chaque soir."
+  },
+  "4": {
+    "title": "Se retourner et tout porter à la bouche",
+    "summary": "Bébé a très envie d'explorer, et tout finit dans la bouche. Les premiers retournements arrivent, et l'intérêt pour la nourriture grandit à l'approche de six mois.",
+    "motor": "Bébé se retourne du ventre sur le dos, puis plus tard du dos sur le ventre. Bébé attrape d'une seule main, fait passer les objets d'une main à l'autre et tient en position assise avec un appui.",
+    "cognitive": "Bébé explore les objets en les portant à la bouche, en les secouant et en les cognant. Ce qui est hors de portée attise sa curiosité, et bébé cherche du regard un jouet tombé.",
+    "language": "Bébé babille en enchaînant des sons comme « ba-ba » et pousse des cris de joie. Vers six mois, bébé réagit à son prénom.",
+    "social": "Bébé reconnaît les visages familiers et peut se méfier des inconnus. Bébé aime se regarder dans un miroir et jouer avec vous.",
+    "tips": "Ne laissez jamais bébé sans surveillance sur un lit ou une table à langer maintenant que les retournements ont commencé. Vers six mois, quand bébé tient en position assise avec un appui et s'intéresse à la nourriture, commencez les aliments solides en complément du lait."
+  },
+  "6": {
+    "title": "S'asseoir et goûter",
+    "summary": "La position assise offre un nouveau point de vue sur le monde. Bébé goûte ses premiers aliments, babille beaucoup et sait clairement qui fait partie de la famille.",
+    "motor": "Bébé tient en position assise sans soutien et prend appui sur ses jambes quand on le tient debout. Bébé ramène les petits objets vers soi en ratissant avec les doigts.",
+    "cognitive": "Bébé cherche les objets en partie cachés et aime laisser tomber des choses pour voir ce qui se passe. Bébé commence à comprendre que les choses continuent d'exister quand on ne les voit plus.",
+    "language": "Bébé associe consonnes et voyelles dans un babillage comme « ma-ma » ou « pa-pa », sans y mettre encore de sens. Bébé comprend le ton de votre voix.",
+    "social": "La peur de l'étranger peut apparaître, et bébé préfère les personnes qui s'en occupent d'habitude. Bébé adore jouer à « coucou, caché ! » et réagit aux émotions des autres.",
+    "tips": "Proposez des aliments mous et variés, et laissez bébé toucher et manger avec ses doigts. Faites du sol un espace sûr pour bouger : protégez les prises électriques et retirez les petits objets."
+  },
+  "8": {
+    "title": "En mouvement",
+    "summary": "Beaucoup de bébés commencent à ramper, à marcher à quatre pattes ou à se déplacer sur les fesses, et se hissent debout. Se séparer de vous peut soudain devenir difficile.",
+    "motor": "Bébé s'assoit sans aide, avance à quatre pattes ou à sa manière et se hisse debout. Bébé saisit de petites choses entre le pouce et l'index.",
+    "cognitive": "Bébé retrouve un jouet que vous cachez sous un tissu. Bébé regarde la bonne image ou la bonne personne quand vous la nommez.",
+    "language": "Bébé babille en longues suites de sons qui ressemblent à de la parole et imite les sons et les gestes. Bébé comprend « non » et lève les bras pour être pris dans les bras.",
+    "social": "Bébé reste très accroché aux adultes familiers et peut pleurer quand vous partez. Bébé a ses jouets préférés et montre plusieurs expressions du visage.",
+    "tips": "Dites au revoir brièvement et calmement plutôt que de vous éclipser : cela construit la confiance. Sécurisez les escaliers, les placards et tout ce qui peut être tiré vers le bas."
+  },
+  "10": {
+    "title": "En route vers les premiers pas",
+    "summary": "Bébé se déplace en se tenant aux meubles, comprend bien plus de choses que ce que ses mots permettent de dire et prononce peut-être un premier mot. Le premier anniversaire approche.",
+    "motor": "Bébé longe les meubles en s'y tenant, peut tenir debout sans appui un instant et faire ses premiers pas. Bébé met des objets dans une boîte et les en ressort.",
+    "cognitive": "Bébé imite les gestes, utilise correctement des objets comme une tasse ou une brosse et suit des consignes simples comme « donne-le-moi ».",
+    "language": "Bébé fait « au revoir » de la main, secoue la tête pour dire « non » et peut dire « maman », « papa » ou un autre mot en lui donnant du sens. Bébé essaie de répéter les mots que vous dites.",
+    "social": "Bébé montre des préférences nettes pour certaines personnes et certaines choses, et teste votre réaction. Bébé vous tend un livre pour écouter une histoire.",
+    "tips": "Nommez ce que bébé regarde ou montre du doigt, et lisez des livres d'images chaque jour. Proposez des aliments à manger avec les doigts et une tasse ; marcher à n'importe quel moment entre 9 et 18 mois est normal."
+  },
+  "12": {
+    "title": "Premiers pas et premiers mots",
+    "summary": "Votre bébé devient un tout-petit qui marche. La marche et les premiers mots arrivent à des moments très différents selon les enfants, et la curiosité est sans limites.",
+    "motor": "Votre enfant tient debout sans appui et fait des pas, souvent les jambes écartées et d'une démarche hésitante. Votre enfant empile deux cubes et mange avec ses doigts.",
+    "cognitive": "Votre enfant explore en secouant, en cognant et en lançant, et retrouve facilement les objets cachés. Votre enfant imite ce que vous faites, par exemple parler au téléphone.",
+    "language": "Votre enfant dit un à trois mots en plus de « maman » et « papa », et en comprend beaucoup plus. Votre enfant pointe du doigt pour demander quelque chose ou pour vous le montrer.",
+    "social": "Votre enfant montre son affection par des câlins et des bisous, et applaudit quand la joie déborde. La timidité face aux inconnus et le besoin de s'accrocher à vous dans les situations nouvelles sont possibles.",
+    "tips": "Laissez votre enfant marcher pieds nus à l'intérieur et s'exercer sur un sol sûr. Décrivez ce que vous faites avec des phrases courtes et simples."
+  },
+  "15": {
+    "title": "Graine d'aventure",
+    "summary": "La marche libère les mains, et votre enfant veut tout porter, tout escalader, tout essayer. Une volonté propre commence à se manifester.",
+    "motor": "Votre enfant marche bien, commence à courir avec raideur et grimpe sur les meubles. Votre enfant gribouille, boit à la tasse et essaie d'utiliser une cuillère.",
+    "cognitive": "Votre enfant sait à quoi servent les objets du quotidien et montre une partie du corps. Votre enfant suit une consigne simple sans l'aide de gestes.",
+    "language": "Votre enfant utilise plusieurs mots isolés et secoue la tête pour dire « non ». Votre enfant pointe du doigt pour vous montrer quelque chose d'intéressant et partager ce moment.",
+    "social": "Votre enfant imite les autres enfants et les adultes, et vous montre ses jouets. Les premières colères apparaissent quand les envies dépassent les capacités.",
+    "tips": "Proposez des choix simples entre deux options pour limiter les bras de fer. Gardez votre calme pendant les colères : nommez l'émotion et maintenez la limite."
+  },
+  "18": {
+    "title": "« C'est moi qui fais ! »",
+    "summary": "Le désir d'autonomie est fort et les mots commencent à se multiplier. Le jeu de faire semblant fait son apparition.",
+    "motor": "Votre enfant court, tape dans un ballon et monte les marches en se tenant. Votre enfant construit une tour de trois ou quatre cubes et aide au déshabillage.",
+    "cognitive": "Votre enfant commence à faire semblant, par exemple en donnant à manger à une poupée. Votre enfant résout de petits problèmes en tâtonnant et trie les formes.",
+    "language": "Votre enfant dit dix à vingt mots, voire plus, et en apprend de nouveaux chaque semaine. Votre enfant montre du doigt les images d'un livre quand vous les nommez.",
+    "social": "Votre enfant dit souvent « non » et s'éloigne de vous pour explorer, tout en vérifiant que vous n'êtes pas loin. Votre enfant joue à côté des autres enfants plutôt qu'avec eux.",
+    "tips": "Laissez votre enfant participer aux petites tâches, même si cela prend plus de temps. Gardez des routines prévisibles : elles rassurent quand les émotions débordent."
+  },
+  "21": {
+    "title": "L'explosion du vocabulaire",
+    "summary": "Le vocabulaire s'enrichit vite et deux mots s'assemblent en petites phrases. Les émotions sont grandes et la maîtrise de soi encore toute petite.",
+    "motor": "Votre enfant court avec plus d'aisance, saute à pieds joints et lance une balle par-dessus l'épaule. Votre enfant tourne les pages une à une et se sert bien d'une cuillère.",
+    "cognitive": "Votre enfant joue avec plusieurs jouets à la fois et commence à trier par forme et par couleur. Votre enfant se souvient de la place des choses.",
+    "language": "Votre enfant associe deux mots, comme « encore lait », et en connaît une cinquantaine ou plus. Votre enfant nomme les objets et les images qui lui sont familiers.",
+    "social": "Votre enfant remarque quand quelqu'un a mal ou a du chagrin et peut essayer de consoler. L'opposition et les colères sont fréquentes et normales.",
+    "tips": "Lisez ensemble chaque jour et enrichissez ce que dit votre enfant : « Voiture ! » – « Oui, une grosse voiture rouge. » Prévenez votre enfant avant de changer d'activité."
+  },
+  "24": {
+    "title": "Deux ans : une volonté bien à soi",
+    "summary": "À deux ans, votre enfant veut décider et faire les choses sans aide, tout en ayant encore besoin de vous savoir tout près. Le langage permet de vraies petites conversations.",
+    "motor": "Votre enfant grimpe, court et tape dans un ballon avec assurance, et monte les escaliers. Votre enfant mange à la cuillère, tourne les poignées de porte et commence à enlever ses vêtements.",
+    "cognitive": "Votre enfant suit des consignes en deux étapes et aime les puzzles simples. Le jeu de faire semblant s'enrichit, avec de petites histoires.",
+    "language": "Votre enfant fait des phrases de deux ou trois mots et utilise « moi » et « à moi ». Les proches comprennent environ la moitié de ce que dit votre enfant.",
+    "social": "Les autres enfants l'enthousiasment, mais partager reste difficile. Votre enfant passe vite de l'envie d'indépendance au besoin de réconfort.",
+    "tips": "Posez quelques limites claires et cohérentes, et félicitez ce qui se passe bien. Beaucoup d'enfants se montrent prêts pour l'apprentissage du pot entre deux et trois ans ; suivez les signaux de votre enfant."
+  },
+  "30": {
+    "title": "L'âge des questions",
+    "summary": "L'imagination prend son envol et les questions commencent. Le jeu avec les autres enfants devient peu à peu plus coopératif.",
+    "motor": "Votre enfant saute d'une marche basse, pédale sur un tricycle et marche sur la pointe des pieds. Votre enfant trace des traits et des ronds et enfile de grosses perles.",
+    "cognitive": "Votre enfant comprend « pareil » et « différent », nomme quelques couleurs et trie les objets. Votre enfant joue à faire semblant en endossant des rôles.",
+    "language": "Votre enfant fait des phrases de trois mots ou plus et pose des questions avec « quoi » et « où ». Son vocabulaire compte plusieurs centaines de mots.",
+    "social": "Votre enfant commence à attendre son tour avec de l'aide et montre une grande palette d'émotions. Des peurs peuvent apparaître, par exemple celle du noir.",
+    "tips": "Prenez les peurs au sérieux et réconfortez sans longues explications. Laissez du temps pour le jeu libre, dehors chaque jour si possible."
+  },
+  "36": {
+    "title": "Trois ans : imagination et copains",
+    "summary": "Un âge bavard et plein d'imagination. Votre enfant joue avec les autres, raconte de petites histoires et se débrouille davantage dans la vie de tous les jours.",
+    "motor": "Votre enfant court et grimpe avec aisance, pédale sur un tricycle et monte les escaliers en alternant les pieds. Votre enfant dessine un rond et utilise une fourchette.",
+    "cognitive": "Votre enfant fait des puzzles de trois ou quatre pièces, comprend ce que veut dire « deux » et sait ce qui est « à moi » et « à toi ». L'imaginaire et la réalité se mélangent.",
+    "language": "Votre enfant fait des phrases que les personnes extérieures comprennent en grande partie et demande sans cesse « pourquoi ? ». Votre enfant dit son prénom et son âge.",
+    "social": "Votre enfant joue avec les autres, attend son tour et s'inquiète quand un copain ou une copine pleure. La séparation d'avec les parents se passe plus facilement.",
+    "tips": "Répondez patiemment aux nombreuses questions et posez-en à votre tour. Limitez le temps d'écran et laissez de la place au jeu de faire semblant et aux camarades de jeu."
+  },
+  "48": {
+    "title": "Quatre ans : des histoires et des règles",
+    "summary": "À quatre ans, les enfants débordent d'énergie, d'histoires et d'opinions. Les règles des jeux deviennent intéressantes et les copains comptent davantage.",
+    "motor": "Votre enfant saute à cloche-pied et tient en équilibre sur un pied, attrape un ballon après un rebond et se sert à boire. Votre enfant utilise des ciseaux et dessine un bonhomme avec quelques parties du corps.",
+    "cognitive": "Votre enfant nomme plusieurs couleurs et plusieurs nombres, comprend ce que compter veut dire et commence à saisir la notion de temps. Votre enfant devine la suite d'une histoire.",
+    "language": "Votre enfant raconte des histoires et ce qui s'est passé dans la journée avec des phrases complètes. Votre enfant chante des chansons et récite des comptines de mémoire.",
+    "social": "Votre enfant préfère jouer avec les autres plutôt qu'en solitaire et coopère dans les jeux. Distinguer le vrai de l'imaginaire reste souvent difficile.",
+    "tips": "Jouez à des jeux de société simples pour s'exercer à attendre son tour, à gagner et à perdre. Laissez votre enfant s'habiller, se laver les mains et aider en cuisine sans votre aide."
+  },
+  "60": {
+    "title": "Cinq ans : en route vers l'école",
+    "summary": "Un âge plus équilibré, avec l'envie de faire plaisir. Votre enfant respecte les règles, a de vrais amis et s'intéresse aux lettres et aux chiffres.",
+    "motor": "Votre enfant sautille, fait des galipettes et sait peut-être faire du vélo. Votre enfant écrit quelques lettres, dessine des personnages reconnaissables et va aux toilettes sans aide.",
+    "cognitive": "Votre enfant compte dix objets ou plus, connaît des choses du quotidien comme l'argent et la nourriture, et se concentre plus longtemps sur une activité.",
+    "language": "Votre enfant parle clairement, avec des phrases plus longues, emploie le futur et raconte une histoire simple. Votre enfant connaît son nom et son adresse.",
+    "social": "Votre enfant veut ressembler à ses amis et leur faire plaisir. Les règles sont acceptées plus facilement, et le vrai se distingue du « pour de faux ».",
+    "tips": "Lisez à voix haute chaque jour et jouez avec les rimes, les lettres et les chiffres, sans pression. Un sommeil suffisant et des jeux en plein air préparent mieux à l'école que des exercices répétés."
+  },
+  "72": {
+    "title": "Six ans : l'entrée à l'école",
+    "summary": "L'école apporte de nouveaux rythmes, de nouvelles exigences et de nouvelles amitiés. L'apprentissage de la lecture et de l'écriture commence pour de bon.",
+    "motor": "Bon équilibre et bonne coordination ; votre enfant apprend à faire du vélo, à nager ou à sauter à la corde. Votre enfant noue ses lacets et écrit des lettres et des chiffres. Les premières dents de lait tombent.",
+    "cognitive": "Votre enfant commence à lire et à faire des calculs simples, et comprend l'ordre des événements. Sa pensée reste concrète et liée à sa propre expérience.",
+    "language": "Votre enfant dispose d'un vocabulaire étendu et d'une grammaire correcte la plupart du temps. Votre enfant aime les blagues et les devinettes, et sait expliquer ce qui s'est passé et pourquoi.",
+    "social": "Votre enfant veut être apprécié de ses amis et de ses enseignants, et se montre sensible aux critiques. Son sens de la justice est fort, même si perdre reste difficile.",
+    "tips": "Gardez des matins et des soirs prévisibles, et veillez à dix à onze heures de sommeil. Intéressez-vous à l'école sans vous focaliser uniquement sur les résultats."
+  },
+  "84": {
+    "title": "Sept ans : l'âge de la réflexion",
+    "summary": "Un âge plus réfléchi et plus sérieux. Votre enfant raisonne avec plus de logique et se compare aux autres.",
+    "motor": "Les gestes gagnent en précision ; l'écriture devient plus assurée. Votre enfant aime s'entraîner, par exemple aux jeux de ballon, à la danse ou à l'escalade.",
+    "cognitive": "Votre enfant lit avec plus d'aisance, comprend le temps et la logique simple, et sait anticiper. Votre enfant peut concevoir que les autres pensent différemment.",
+    "language": "Votre enfant décrit en détail ses expériences et ses émotions, et suit des consignes plus longues. La lecture plaisir fait ses débuts.",
+    "social": "Les amitiés deviennent plus stables, souvent avec des enfants du même sexe. Votre enfant peut se juger sévèrement et s'inquiéter de ses erreurs.",
+    "tips": "Félicitez l'effort et la persévérance plutôt que le talent. Confiez à votre enfant de petites responsabilités régulières à la maison."
+  },
+  "96": {
+    "title": "Huit ans : compétences et amitiés",
+    "summary": "À huit ans, les enfants veulent se sentir capables et faire partie d'un groupe. Les loisirs, les collections et les meilleurs amis comptent beaucoup.",
+    "motor": "La force et l'endurance augmentent, et l'habileté progresse en sport comme dans les activités manuelles. Votre enfant manie les outils et les instruments avec une maîtrise croissante.",
+    "cognitive": "Votre enfant raisonne logiquement sur des choses concrètes, organise et classe. Votre enfant sait gérer l'argent et le temps, et se concentre plus longtemps.",
+    "language": "Votre enfant lit désormais pour apprendre, et plus seulement pour apprendre à lire. Votre enfant exprime ses opinions, défend son point de vue et comprend les jeux de mots.",
+    "social": "L'appartenance au groupe compte, et la comparaison avec les autres façonne l'image de soi. Votre enfant comprend mieux le point de vue d'autrui.",
+    "tips": "Soutenez un ou deux centres d'intérêt sans surcharger l'emploi du temps. Parlez ouvertement des amitiés, des moqueries et de ce qui est juste."
+  },
+  "108": {
+    "title": "Neuf ans : une autonomie grandissante",
+    "summary": "Un pas de plus vers l'autonomie. Les camarades gagnent en influence et votre enfant veut avoir davantage son mot à dire ; les premiers signes de la puberté peuvent apparaître, surtout chez les filles.",
+    "motor": "La coordination et la rapidité de réaction sont bien développées. La croissance est régulière ; chez certains enfants, une poussée de croissance commence.",
+    "cognitive": "Votre enfant planifie et mène à bien des projets plus longs, et réfléchit aux causes et aux conséquences. Votre enfant développe ses propres centres d'intérêt et de vraies connaissances dans ces domaines.",
+    "language": "Votre enfant lit des livres plus longs et écrit des textes cohérents. Le langage lui sert à négocier, à convaincre et à plaisanter.",
+    "social": "Les amis et la loyauté sont très importants, et la pression du groupe commence. La conscience morale et le sens du bien et du mal s'affirment.",
+    "tips": "Parlez des changements du corps avant qu'ils ne surviennent. Fixez ensemble les règles pour les écrans et le téléphone, et expliquez-en les raisons."
+  },
+  "120": {
+    "title": "Dix ans : au seuil de la puberté",
+    "summary": "La dernière ligne droite de l'enfance. Beaucoup de filles et quelques garçons entrent dans la puberté, et les enfants prennent davantage conscience d'eux-mêmes et de leur corps.",
+    "motor": "Les filles commencent souvent une poussée de croissance ; le développement de la poitrine peut débuter. La motricité s'affine et les capacités physiques varient beaucoup d'un enfant à l'autre.",
+    "cognitive": "Votre enfant gère un travail scolaire plus complexe, planifie et prend des responsabilités. La pensée abstraite commence à se développer.",
+    "language": "Votre enfant comprend l'ironie et les expressions imagées, et adapte son langage à la personne qui écoute. Votre enfant sait résumer et argumenter par écrit.",
+    "social": "Les amitiés proches s'approfondissent, et l'appartenance au groupe compte énormément. Votre enfant devient plus pudique, garde davantage de choses pour soi et se sent plus vite dans l'embarras.",
+    "tips": "Respectez son besoin croissant d'intimité tout en restant disponible. Donnez des informations honnêtes et posées sur la puberté, Internet et la sécurité."
+  },
+  "132": {
+    "title": "Onze ans : entre l'enfance et l'adolescence",
+    "summary": "Un entre-deux : encore enfant un instant, déjà ado l'instant d'après. Le corps et l'humeur changent.",
+    "motor": "La puberté est en cours pour beaucoup : poussée de croissance, pilosité et, pour de nombreuses filles, les premières règles entre dix et quinze ans. Chez les garçons, les changements commencent souvent maintenant.",
+    "cognitive": "La pensée abstraite se développe : votre enfant raisonne sur ce qui est possible et remet les règles en question. L'organisation peut encore être fragile.",
+    "language": "Votre enfant discute et débat avec plus de nuances, et s'amuse à employer avec ses amis un argot bien à eux.",
+    "social": "Les sautes d'humeur et une conscience de soi plus aiguë sont fréquentes. L'avis des amis pèse lourd, mais votre soutien reste ce qui compte le plus.",
+    "tips": "Écoutez plus que vous ne sermonnez, et choisissez les batailles qui en valent la peine. Préservez le sommeil, l'activité physique quotidienne et les repas partagés."
+  },
+  "144": {
+    "title": "Douze ans : le début de l'adolescence",
+    "summary": "L'adolescence commence. Aux transformations physiques rapides répondent une quête d'identité et un besoin plus fort de se fondre dans le groupe.",
+    "motor": "La croissance est rapide et inégale, ce qui peut rendre les gestes maladroits pendant un temps. Les filles sont souvent bien avancées dans la puberté ; les garçons la commencent.",
+    "cognitive": "Votre ado pense de manière plus abstraite et plus critique, mais son jugement reste immature sous le coup de l'émotion ou de la pression du groupe.",
+    "language": "Votre ado argumente avec habileté et peut parler moins à la maison et davantage avec ses amis, y compris en ligne.",
+    "social": "Votre ado prête une grande attention à son apparence et au regard des autres, réclame plus d'indépendance et teste les limites.",
+    "tips": "Gardez des règles claires, mais expliquez-les et négociez-les. Connaissez ses amis et les espaces en ligne fréquentés, et préférez la curiosité au contrôle."
+  },
+  "156": {
+    "title": "Treize ans : trouver sa place",
+    "summary": "Un âge sensible et intense. Les amis sont au centre de la vie, et les émotions peuvent basculer rapidement.",
+    "motor": "Les garçons commencent généralement leur poussée de croissance et leur voix mue ; beaucoup de filles ont leurs règles. Le rythme de sommeil se décale vers le soir.",
+    "cognitive": "Votre ado réfléchit sur soi et sur les autres, et s'interroge sur la justice et les valeurs. L'évaluation des risques est encore en développement.",
+    "language": "Votre ado exprime ses opinions de façon plus tranchée. L'humour, le sarcasme et le langage du groupe marquent l'appartenance.",
+    "social": "Votre ado peut se replier à la maison et se montrer très sociable avec ses camarades. L'estime de soi est fragile, vite ébranlée par les comparaisons et les réseaux sociaux.",
+    "tips": "Ne prenez pas ce repli pour vous ; proposez des moments ensemble sans insister. Les ados ont besoin de huit à dix heures de sommeil ; convenez ensemble de nuits sans écran."
+  },
+  "168": {
+    "title": "Quatorze ans : tester les limites",
+    "summary": "Le désir d'indépendance grandit. Votre ado remet les adultes en question, essaie des styles et des opinions, et veut décider davantage.",
+    "motor": "Les garçons grandissent vite et prennent du muscle ; la plupart des filles approchent de leur taille adulte. L'appétit et le besoin de sommeil sont importants.",
+    "cognitive": "Votre ado raisonne par hypothèses et planifie mieux, mais le système de récompense du cerveau rend les risques tentants, surtout entre amis.",
+    "language": "Votre ado débat de grands principes et sait défendre une position avec des arguments. Une grande partie de sa communication passe par le numérique.",
+    "social": "Le groupe d'amis et les premiers sentiments amoureux sont importants. Les conflits avec les parents au sujet de la liberté sont fréquents.",
+    "tips": "Accordez la liberté pas à pas, en échange de responsabilités. Parlez ouvertement d'alcool, de sexualité, de consentement et de vie en ligne avant que les situations ne se présentent."
+  },
+  "180": {
+    "title": "Quinze ans : se construire une identité",
+    "summary": "L'identité prend forme : qui suis-je, et quelles sont mes valeurs ? Les centres d'intérêt s'approfondissent et les relations deviennent plus sérieuses.",
+    "motor": "La plupart des filles ont terminé leur croissance ; les garçons continuent de gagner en taille et en force. L'image du corps peut être une préoccupation pour les unes comme pour les autres.",
+    "cognitive": "Votre ado réfléchit à l'avenir, aux idéaux et à la société. Votre ado sait s'organiser et étudier de façon autonome, mais sa motivation varie.",
+    "language": "Votre ado formule des pensées complexes à l'oral comme à l'écrit, et adapte son style à la situation.",
+    "social": "Les amitiés deviennent plus proches et plus intimes, avec peut-être les premières relations amoureuses. Le besoin d'être respecté en tant que personne est fort.",
+    "tips": "Intéressez-vous aux idées de votre ado et prenez-les au sérieux, même en cas de désaccord. Restez à l'écoute des signes d'une tristesse qui dure, d'anxiété ou de changements dans l'alimentation, et demandez de l'aide sans tarder."
+  },
+  "192": {
+    "title": "Seize ans : plus de liberté, plus de responsabilités",
+    "summary": "Votre ado gagne en assurance et en autonomie. Les choix d'orientation, les premiers petits boulots et une liberté plus large apportent de nouvelles responsabilités.",
+    "motor": "La maturité physique est proche chez les filles et progresse chez les garçons. La force, l'endurance et la coordination approchent du niveau adulte.",
+    "cognitive": "Votre ado sait mieux peser les conséquences et se fixer des objectifs. Le contrôle des impulsions mûrit encore, en particulier dans les situations exaltantes.",
+    "language": "Votre ado discute en profondeur de sujets abstraits comme la politique, l'éthique et l'avenir.",
+    "social": "Les relations deviennent plus réciproques, et celle avec les parents s'apaise souvent. Votre ado se forge ses propres valeurs, parfois différentes de celles de la famille.",
+    "tips": "Associez votre ado à de vraies décisions concernant l'argent, les études et la vie de famille. Convenez de règles claires pour les soirées, les déplacements et la sécurité routière."
+  },
+  "204": {
+    "title": "Dix-sept ans : le regard tourné vers l'avenir",
+    "summary": "Au seuil de l'âge adulte. Les pensées se tournent vers les études, le travail et la vie après le lycée, entre enthousiasme et inquiétude.",
+    "motor": "La plupart ont atteint, ou presque, leur taille adulte. Le besoin de sommeil reste élevé malgré des journées bien remplies.",
+    "cognitive": "Votre ado se projette plus loin et réfléchit à ses points forts et à ses points faibles. Les raisonnements complexes et le travail en autonomie sont à sa portée.",
+    "language": "Votre ado communique à la manière d'un adulte avec des interlocuteurs variés : enseignants, employeurs, administrations.",
+    "social": "Le sentiment de soi s'affermit et les relations sont plus stables. La pression des résultats et de l'avenir peut se faire sentir.",
+    "tips": "Soyez une oreille attentive pour ses projets d'avenir, sans les orienter. Transmettez les savoir-faire pratiques de la vie : cuisiner, tenir un budget, prendre ses rendez-vous."
+  },
+  "216": {
+    "title": "Dix-huit ans : jeune adulte",
+    "summary": "La majorité légale est atteinte dans la plupart des pays, mais le développement se poursuit. Quitter le lycée, et peut-être la maison, représente de grands changements.",
+    "motor": "Le corps a terminé, ou presque, sa croissance ; certains jeunes hommes grandissent encore un peu. Les performances physiques approchent de leur maximum.",
+    "cognitive": "Le cerveau poursuit sa maturation, en particulier les zones de la planification, du jugement et du contrôle des impulsions. Les expériences nouvelles sont une source d'apprentissage rapide.",
+    "language": "Votre jeune adulte exprime et défend ses opinions, et s'approprie le langage des études et du monde du travail.",
+    "social": "Votre jeune adulte explore l'indépendance, les relations et l'identité. La famille reste un port d'attache nécessaire, mais d'une manière nouvelle.",
+    "tips": "Passez de la direction au conseil : proposez votre soutien quand on vous le demande et laissez-lui la responsabilité de ses décisions. Gardez un contact régulier, sans surveiller."
+  },
+  "228": {
+    "title": "19–20 ans : le temps de l'exploration",
+    "summary": "L'entrée dans l'âge adulte : le moment d'essayer des études, des emplois, des lieux et des relations. L'instabilité est normale à ce stade.",
+    "motor": "Les années du pic physique commencent : force, vitesse et récupération sont au plus haut. Les habitudes de sommeil, d'alimentation, d'activité physique et de consommation d'alcool se mettent en place.",
+    "cognitive": "La pensée devient plus nuancée, capable d'accepter l'incertitude et la pluralité des points de vue. La planification et la maîtrise de soi continuent de progresser.",
+    "language": "Le langage professionnel et universitaire s'affine, tout comme la capacité à argumenter et à négocier.",
+    "social": "Votre jeune adulte construit son propre réseau social et des relations amoureuses plus profondes. Le doute et la solitude accompagnent souvent la liberté.",
+    "tips": "Montrez que vous croyez en ses capacités et restez disponible sans juger. L'aide pour l'argent et le logement fonctionne mieux lorsqu'elle s'accompagne d'accords clairs."
+  },
+  "252": {
+    "title": "21–22 ans : trouver sa voie",
+    "summary": "Les choix de carrière, d'études et de relations commencent à se stabiliser. L'autonomie grandit, sur le plan financier comme affectif.",
+    "motor": "Le corps et les capacités physiques sont à leur maximum. Le mode de vie pose désormais les bases de la santé à long terme.",
+    "cognitive": "Le jugement, la planification à long terme et la régulation des émotions gagnent en stabilité. Une véritable expertise se développe dans les domaines choisis.",
+    "language": "Votre jeune adulte communique avec assurance dans un cadre professionnel et s'adapte à des publics différents.",
+    "social": "Les relations deviennent plus engagées et plus égalitaires. La relation avec les parents évolue vers un rapport d'adulte à adulte.",
+    "tips": "Rencontrez-vous d'adulte à adulte : demandez son avis et partagez votre expérience sans rien imposer. Respectez ses choix de partenaire, de travail et de mode de vie."
+  },
+  "276": {
+    "title": "23–25 ans : s'installer dans l'âge adulte",
+    "summary": "La maturation du cerveau, en particulier du cortex préfrontal, est en grande partie achevée vers le milieu de la vingtaine. L'identité et le cap à donner à sa vie sont plus clairs.",
+    "motor": "La maturité physique est complète. La masse osseuse atteint son maximum durant ces années, grâce à l'activité physique et à une bonne alimentation.",
+    "cognitive": "La planification, l'évaluation des risques et le contrôle des impulsions atteignent le niveau adulte. Les décisions reposent davantage sur ses propres valeurs et sur son expérience.",
+    "language": "La maîtrise de la langue est aboutie, au travail, dans les relations et dans la vie en société.",
+    "social": "Le sentiment d'identité est stable, tout comme la capacité à entretenir des relations et à assumer des responsabilités dans la durée. Beaucoup construisent une carrière ou fondent une famille.",
+    "tips": "Votre rôle est désormais d'accompagner et de soutenir. Savourez la relation d'adulte à adulte que vous avez construite ensemble."
+  }
+}

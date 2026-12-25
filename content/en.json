@@ -1,0 +1,299 @@
+{
+  "0": {
+    "title": "Newborn: settling in",
+    "summary": "The first weeks are about recovering from birth, feeding, sleeping and getting to know each other. Behaviour is mostly reflexes, and day and night are not yet sorted out.",
+    "motor": "Movements are jerky and driven by reflexes: rooting, sucking, grasping and startling. Can briefly lift the head during tummy time and keeps the hands mostly fisted.",
+    "cognitive": "Sees best at about 20–30 cm, roughly the distance to your face while feeding. Prefers faces and high-contrast patterns, and recognises your voice and smell.",
+    "language": "Communicates by crying, with different cries for hunger, discomfort and tiredness. Startles or goes quiet at sounds and turns toward familiar voices.",
+    "social": "Calms when held, rocked and spoken to softly. Short moments of quiet alertness are the best time for eye contact.",
+    "tips": "Feed on demand, offer plenty of skin-to-skin contact and short supervised tummy time. Always place baby on their back to sleep, and rest whenever you can."
+  },
+  "1": {
+    "title": "First smiles",
+    "summary": "Baby is awake and alert for longer and starts to respond to you. The first real social smile usually appears around six weeks.",
+    "motor": "Holds the head up for a few seconds on the tummy and moves arms and legs more smoothly. Hands begin to open more often.",
+    "cognitive": "Follows a face or a toy with the eyes for a short distance. Starts to notice routines, such as getting excited before a feed.",
+    "language": "Begins to coo and make soft vowel sounds besides crying. Reacts to loud sounds and listens when you speak.",
+    "social": "Smiles back at you and looks at your face with interest. Evening fussiness often peaks around six to eight weeks and then eases.",
+    "tips": "Talk, sing and copy baby's sounds to start little conversations. Fussy evenings are common at this age; carrying, rocking and taking turns with another adult help."
+  },
+  "2": {
+    "title": "Cooing and discovering hands",
+    "summary": "Baby becomes more sociable and predictable. Smiles come easily and the hands become a fascinating discovery.",
+    "motor": "Lifts head and chest when lying on the tummy and kicks strongly. Opens and closes the hands and brings them to the mouth.",
+    "cognitive": "Watches you move around the room and studies own hands. Shows boredom by fussing when nothing changes for a while.",
+    "language": "Coos, gurgles and answers your voice with sounds. Turns the head toward where a sound comes from.",
+    "social": "Smiles at people to get attention and enjoys being talked to. Starts to calm briefly by sucking on hands.",
+    "tips": "Offer daily tummy time on a firm surface and things to look at. Answer baby's sounds as if you are having a conversation."
+  },
+  "3": {
+    "title": "Laughing and reaching",
+    "summary": "A cheerful, curious stage. Baby laughs, holds the head steady and starts reaching for what looks interesting.",
+    "motor": "Holds the head steady without support and pushes up on the forearms. Swipes at toys and may hold one placed in the hand.",
+    "cognitive": "Recognises familiar people and objects from a distance. Uses eyes and hands together, looking at a toy and then reaching for it.",
+    "language": "Chuckles and laughs, and babbles with expression. Makes sounds back when you talk.",
+    "social": "Smiles spontaneously, especially at people, and enjoys play. May cry when playing stops.",
+    "tips": "Give safe objects with different textures to grasp and mouth. Start a simple bedtime routine: the same calm steps in the same order each evening."
+  },
+  "4": {
+    "title": "Rolling and exploring by mouth",
+    "summary": "Baby is eager to explore, and everything goes into the mouth. Rolling over begins, and interest in food grows toward six months.",
+    "motor": "Rolls from tummy to back and later from back to tummy. Reaches with one hand, passes objects between hands and sits with support.",
+    "cognitive": "Explores objects by mouthing, shaking and banging them. Is curious about things out of reach and looks for a dropped toy.",
+    "language": "Babbles with strings of sounds such as 'ba-ba' and squeals with delight. Responds to own name around six months.",
+    "social": "Knows familiar faces and may be wary of strangers. Likes looking in a mirror and playing with you.",
+    "tips": "Never leave baby alone on a bed or changing table now that rolling has started. Around six months, when baby can sit with support and shows interest in food, start solid foods alongside milk."
+  },
+  "6": {
+    "title": "Sitting and tasting",
+    "summary": "Sitting opens up a new view of the world. Baby tries first foods, babbles a lot and clearly knows who belongs to the family.",
+    "motor": "Sits without support and bears weight on the legs when held standing. Rakes small objects toward the body with the fingers.",
+    "cognitive": "Looks for things that are partly hidden and enjoys dropping objects to see what happens. Begins to understand that things still exist when out of sight.",
+    "language": "Combines consonants and vowels into babble such as 'ma-ma' and 'da-da', without meaning yet. Understands the tone of your voice.",
+    "social": "Stranger anxiety may appear, and baby prefers familiar carers. Enjoys peekaboo and responds to other people's emotions.",
+    "tips": "Offer a variety of soft foods and let baby touch and self-feed. Make the floor a safe place to move: cover sockets and remove small objects."
+  },
+  "8": {
+    "title": "On the move",
+    "summary": "Many babies start crawling, shuffling or scooting, and pull up to stand. Separation from you can suddenly become hard.",
+    "motor": "Gets into a sitting position alone, crawls or moves in own way and pulls up to stand. Picks up small things between thumb and forefinger.",
+    "cognitive": "Finds a toy you hide under a cloth. Looks at the right picture or person when you name it.",
+    "language": "Babbles in long chains that sound like speech and copies sounds and gestures. Understands 'no' and lifts arms to be picked up.",
+    "social": "Is clingy with familiar adults and may cry when you leave. Has favourite toys and shows several facial expressions.",
+    "tips": "Say goodbye briefly and calmly instead of slipping away; this builds trust. Secure stairs, cupboards and anything that can be pulled down."
+  },
+  "10": {
+    "title": "Cruising toward the first steps",
+    "summary": "Baby walks along furniture, understands far more than they can say and may speak a first word. The first birthday is close.",
+    "motor": "Cruises along furniture, may stand alone for a moment and may take first steps. Puts objects into a container and takes them out.",
+    "cognitive": "Copies gestures, uses objects correctly such as a cup or brush, and follows simple directions like 'give it to me'.",
+    "language": "Waves bye-bye, shakes the head for 'no' and may say 'mama', 'dada' or another word with meaning. Tries to repeat words you say.",
+    "social": "Shows clear preferences for people and things and tests your reaction. Hands you a book to hear a story.",
+    "tips": "Name what baby looks or points at, and read picture books every day. Offer finger foods and a cup; walking anywhere between 9 and 18 months is normal."
+  },
+  "12": {
+    "title": "First steps and first words",
+    "summary": "A toddler now. Walking and the first words arrive at very different times for different children, and curiosity is endless.",
+    "motor": "Stands alone and takes steps, often with a wide, wobbly gait. Stacks two blocks and feeds self with the fingers.",
+    "cognitive": "Explores by shaking, banging and throwing, and finds hidden things easily. Copies what you do, like talking on a phone.",
+    "language": "Says one to three words besides 'mama' and 'dada' and understands many more. Points to ask for something or to show you something.",
+    "social": "Shows affection with hugs and kisses and claps when excited. May be shy with strangers and cling in new situations.",
+    "tips": "Let your toddler walk barefoot indoors and practise on safe ground. Describe what you are doing in short, simple sentences."
+  },
+  "15": {
+    "title": "Little explorer",
+    "summary": "Walking frees the hands, and your toddler wants to carry, climb and try everything. A will of their own is showing.",
+    "motor": "Walks well, begins to run stiffly and climbs onto furniture. Scribbles, drinks from a cup and tries to use a spoon.",
+    "cognitive": "Knows what everyday things are for and points to a body part. Follows one-step directions without gestures.",
+    "language": "Uses several single words and shakes the head 'no'. Points to show you something interesting and to share the moment.",
+    "social": "Copies other children and adults and shows toys to you. First tantrums appear when wishes and abilities do not match.",
+    "tips": "Offer simple choices between two things to reduce battles. Stay calm in tantrums: name the feeling and keep the limit."
+  },
+  "18": {
+    "title": "Me do it",
+    "summary": "The drive for independence is strong and words are starting to multiply. Pretend play begins.",
+    "motor": "Runs, kicks a ball and walks up steps holding on. Builds a tower of three or four blocks and helps undress.",
+    "cognitive": "Starts simple pretend play such as feeding a doll. Solves small problems by trial and error and sorts shapes.",
+    "language": "Says ten to twenty words or more and learns new ones every week. Points to pictures in a book when you name them.",
+    "social": "Says 'no' often, moves away from you to explore but checks that you are near. Plays beside other children rather than with them.",
+    "tips": "Let your toddler help with small tasks, even when it takes longer. Keep routines predictable; they give security when emotions run high."
+  },
+  "21": {
+    "title": "Word explosion",
+    "summary": "Vocabulary grows fast and two words are joined into small sentences. Feelings are big and self-control is still small.",
+    "motor": "Runs more smoothly, jumps with both feet and throws a ball overhand. Turns pages one at a time and uses a spoon well.",
+    "cognitive": "Plays with more than one toy at a time and begins to sort by shape and colour. Remembers where things belong.",
+    "language": "Puts two words together, such as 'more milk', and has around fifty words or more. Names familiar objects and pictures.",
+    "social": "Notices when others are hurt or upset and may try to comfort. Defiance and tantrums are common and normal.",
+    "tips": "Read together daily and expand what your child says: 'Car!' – 'Yes, a big red car.' Give warnings before changing activity."
+  },
+  "24": {
+    "title": "Two years: a will of their own",
+    "summary": "Your two-year-old wants to decide and to do things alone, yet still needs you close. Language allows real small conversations.",
+    "motor": "Climbs, runs and kicks with confidence and walks up stairs. Eats with a spoon, turns door handles and starts to take off clothes.",
+    "cognitive": "Follows two-step instructions and enjoys simple puzzles. Pretend play becomes richer, with small stories.",
+    "language": "Speaks in two- to three-word sentences and uses 'me' and 'mine'. People who know the child understand about half of what is said.",
+    "social": "Is excited by other children but finds sharing hard. Swings quickly between independence and needing comfort.",
+    "tips": "Set a few clear, consistent limits and praise what goes well. Many children show readiness for potty training between two and three; follow your child's signals."
+  },
+  "30": {
+    "title": "Asking why",
+    "summary": "Imagination takes off and questions begin. Play with other children slowly becomes more cooperative.",
+    "motor": "Jumps off a low step, pedals a tricycle and walks on tiptoe. Draws lines and circles and threads large beads.",
+    "cognitive": "Understands 'same' and 'different', names some colours and sorts objects. Plays make-believe with roles.",
+    "language": "Uses sentences of three or more words and asks 'what' and 'where' questions. Has a vocabulary of several hundred words.",
+    "social": "Starts to take turns with help and shows a wide range of feelings. May develop fears, for example of the dark.",
+    "tips": "Take fears seriously and offer comfort without long explanations. Give time for free play, outdoors every day if possible."
+  },
+  "36": {
+    "title": "Three years: imagination and friends",
+    "summary": "A talkative, imaginative age. Your child plays with others, tells little stories and manages more of daily life alone.",
+    "motor": "Runs and climbs easily, pedals a tricycle and walks upstairs with alternating feet. Draws a circle and uses a fork.",
+    "cognitive": "Does puzzles of three or four pieces, understands 'two' and knows what is 'mine' and 'yours'. Mixes fantasy and reality.",
+    "language": "Speaks in sentences that strangers mostly understand and asks 'why' constantly. Says own name and age.",
+    "social": "Plays with other children, takes turns and shows concern for a crying friend. Separates from parents more easily.",
+    "tips": "Answer the many questions patiently and ask some back. Limit screen time and make room for pretend play and playmates."
+  },
+  "48": {
+    "title": "Four years: stories and rules",
+    "summary": "Four-year-olds are full of energy, stories and opinions. Rules in games become interesting, and friends matter more.",
+    "motor": "Hops and stands on one foot, catches a bounced ball and pours a drink. Uses scissors and draws a person with a few body parts.",
+    "cognitive": "Names several colours and numbers, understands counting and begins to grasp time. Predicts what comes next in a story.",
+    "language": "Tells stories and recounts what happened during the day in full sentences. Sings songs and recites rhymes from memory.",
+    "social": "Prefers playing with others to playing alone and cooperates in games. Often cannot yet tell what is real from what is make-believe.",
+    "tips": "Play simple board games to practise turns, winning and losing. Let your child dress, wash hands and help in the kitchen on their own."
+  },
+  "60": {
+    "title": "Five years: getting ready for school",
+    "summary": "More balanced and eager to please. Your child follows rules, has real friends and is curious about letters and numbers.",
+    "motor": "Skips, does somersaults and may ride a bicycle. Writes some letters, draws recognisable figures and manages the toilet alone.",
+    "cognitive": "Counts ten or more objects, knows about everyday things like money and food, and concentrates on a task for longer.",
+    "language": "Speaks clearly in longer sentences, uses the future tense and tells a simple story. Knows own name and address.",
+    "social": "Wants to be like friends and to please them. Agrees to rules more easily and distinguishes real from pretend.",
+    "tips": "Read aloud daily and play with rhymes, letters and numbers without pressure. Enough sleep and outdoor play prepare for school better than drills."
+  },
+  "72": {
+    "title": "Six years: starting school",
+    "summary": "School brings new routines, demands and friendships. Learning to read and write begins in earnest.",
+    "motor": "Good balance and coordination; learns to ride a bike, swim or skip rope. Ties shoelaces and writes letters and numbers. First milk teeth fall out.",
+    "cognitive": "Begins to read and do simple sums, and understands the order of events. Thinking is still concrete and tied to own experience.",
+    "language": "Uses a large vocabulary and correct grammar most of the time. Enjoys jokes and riddles and can explain what happened and why.",
+    "social": "Wants to be liked by friends and teachers and is sensitive to criticism. Strong sense of fairness, though losing is still hard.",
+    "tips": "Keep mornings and evenings predictable and make sure of ten to eleven hours of sleep. Show interest in school without focusing only on results."
+  },
+  "84": {
+    "title": "Seven years: thinking it through",
+    "summary": "A more thoughtful, serious age. Your child reasons more logically and compares themselves with others.",
+    "motor": "Movement becomes more precise; handwriting gets steadier. Enjoys practising skills such as ball games, dance or climbing.",
+    "cognitive": "Reads more fluently, understands time and simple logic, and plans ahead. Can see that others may think differently.",
+    "language": "Describes experiences and feelings in detail and follows longer instructions. Starts to read for pleasure.",
+    "social": "Friendships become more stable, often with children of the same sex. May be self-critical and worry about mistakes.",
+    "tips": "Praise effort and persistence rather than talent. Give small regular responsibilities at home."
+  },
+  "96": {
+    "title": "Eight years: competence and friends",
+    "summary": "Eight-year-olds want to be capable and to belong. Hobbies, collections and best friends are important.",
+    "motor": "Strength and stamina increase, and skills in sports and crafts improve. Uses tools and instruments with growing control.",
+    "cognitive": "Thinks logically about concrete things, organises and classifies. Handles money and time, and concentrates for longer.",
+    "language": "Reads to learn and not only learns to read. Expresses opinions, argues a case and understands wordplay.",
+    "social": "Group belonging matters, and comparison with peers shapes self-image. Understands other people's points of view better.",
+    "tips": "Support one or two interests without overscheduling. Talk openly about friendships, teasing and what is fair."
+  },
+  "108": {
+    "title": "Nine years: growing independence",
+    "summary": "A step toward independence. Peers gain influence and your child wants more say; the first signs of puberty may appear, especially in girls.",
+    "motor": "Coordination and reaction speed are well developed. Growth is steady; some children begin a growth spurt.",
+    "cognitive": "Plans and carries out longer projects and thinks about cause and effect. Develops own interests and expertise.",
+    "language": "Reads longer books and writes coherent texts. Uses language to negotiate, persuade and joke.",
+    "social": "Friends and loyalty are very important, and peer pressure begins. A stronger conscience and sense of right and wrong develop.",
+    "tips": "Talk about body changes before they happen. Agree on rules for screens and phones together and explain the reasons."
+  },
+  "120": {
+    "title": "Ten years: the threshold of puberty",
+    "summary": "The last stretch of childhood. Many girls and some boys enter puberty, and children become more aware of themselves and their bodies.",
+    "motor": "Girls often start a growth spurt; breast development may begin. Motor skills are refined and physical ability varies widely between children.",
+    "cognitive": "Handles more complex schoolwork, plans and takes on responsibility. Begins to think more abstractly.",
+    "language": "Understands irony and figures of speech and adapts language to the listener. Can summarise and argue in writing.",
+    "social": "Close friendships deepen, and belonging to the group matters greatly. Becomes more private and more sensitive to embarrassment.",
+    "tips": "Respect the growing need for privacy while staying available. Give honest, calm information about puberty, the internet and safety."
+  },
+  "132": {
+    "title": "Eleven years: between child and teenager",
+    "summary": "A time in between: childlike one moment and teenage the next. Body and mood are changing.",
+    "motor": "Puberty is under way for many: growth spurt, body hair and, for many girls, the first period between ten and fifteen. Boys' changes often begin now.",
+    "cognitive": "Abstract thinking develops: your child reasons about possibilities and questions rules. Organisation can still be shaky.",
+    "language": "Discusses and debates with more nuance and enjoys their own slang with friends.",
+    "social": "Mood swings and stronger self-consciousness are common. Friends' opinions weigh heavily, yet your support still matters most.",
+    "tips": "Listen more than you lecture and choose which battles are worth having. Protect sleep, daily movement and shared meals."
+  },
+  "144": {
+    "title": "Twelve years: early adolescence",
+    "summary": "Adolescence begins. Rapid physical change is matched by a search for identity and a stronger need to fit in.",
+    "motor": "Growth is fast and uneven, which can make movement temporarily clumsy. Girls are often well into puberty; boys are starting.",
+    "cognitive": "Thinks more abstractly and critically, but judgment under emotion or peer pressure is still immature.",
+    "language": "Argues skilfully and may talk less at home and more with friends, including online.",
+    "social": "Very aware of how they look and of what others think. Wants more independence and tests limits.",
+    "tips": "Keep clear rules but explain and negotiate them. Know the friends and the online spaces, and stay curious rather than controlling."
+  },
+  "156": {
+    "title": "Thirteen years: finding a place",
+    "summary": "A sensitive and intense age. Friends are the centre of life, and feelings can swing quickly.",
+    "motor": "Boys usually start their growth spurt and voice change; many girls have their periods. Sleep rhythm shifts later.",
+    "cognitive": "Reflects on self and others and thinks about justice and values. Risk assessment is still developing.",
+    "language": "Expresses own views more sharply. Humour, sarcasm and group language mark belonging.",
+    "social": "May be withdrawn at home and very social with peers. Self-esteem is fragile and easily affected by comparison and social media.",
+    "tips": "Do not take withdrawal personally; offer time together without pressure. Teenagers need eight to ten hours of sleep; agree on screen-free nights."
+  },
+  "168": {
+    "title": "Fourteen years: testing limits",
+    "summary": "The wish for independence grows. Your teenager questions adults, tries out styles and opinions and wants to decide more.",
+    "motor": "Boys grow quickly and gain muscle; most girls are approaching adult height. Appetite and need for sleep are high.",
+    "cognitive": "Reasons hypothetically and plans better, but the reward system makes risks tempting, especially with friends.",
+    "language": "Debates principles and can defend a position with arguments. Communicates a great deal digitally.",
+    "social": "Peer group and first romantic feelings are important. Conflicts with parents about freedom are common.",
+    "tips": "Give freedom step by step in exchange for responsibility. Talk openly about alcohol, sexuality, consent and online life before the situations arise."
+  },
+  "180": {
+    "title": "Fifteen years: forming an identity",
+    "summary": "Identity is taking shape: who am I, and what do I stand for? Interests deepen and relationships become more serious.",
+    "motor": "Most girls have finished growing; boys continue to gain height and strength. Body image can be a concern for both.",
+    "cognitive": "Thinks about the future, ideals and society. Can plan and study independently but motivation varies.",
+    "language": "Formulates complex thoughts in speech and writing and adapts style to the situation.",
+    "social": "Closer, more intimate friendships and possibly first relationships. Strong need to be respected as an individual.",
+    "tips": "Show interest in your teenager's ideas and take them seriously, even when you disagree. Watch for lasting low mood, anxiety or changes in eating, and seek help early."
+  },
+  "192": {
+    "title": "Sixteen years: more freedom, more responsibility",
+    "summary": "A more confident, independent teenager. School choices, first jobs and wider freedom bring new responsibilities.",
+    "motor": "Physical maturity is close for girls and progressing for boys. Strength, endurance and coordination are near adult levels.",
+    "cognitive": "Better at weighing consequences and setting goals. Impulse control is still maturing, particularly in exciting situations.",
+    "language": "Discusses abstract topics such as politics, ethics and the future in depth.",
+    "social": "Relationships become more mutual, and the relationship with parents often calms. Develops own values, sometimes different from the family's.",
+    "tips": "Involve your teenager in real decisions about money, studies and family matters. Agree on clear rules for parties, travel and traffic safety."
+  },
+  "204": {
+    "title": "Seventeen years: looking ahead",
+    "summary": "On the edge of adulthood. Thoughts turn to education, work and life after school, with both excitement and worry.",
+    "motor": "Most have reached or nearly reached adult height. Sleep need remains high although schedules are full.",
+    "cognitive": "Plans further ahead and reflects on own strengths and weaknesses. Handles complex reasoning and independent study.",
+    "language": "Communicates in an adult way with different people, such as teachers, employers and authorities.",
+    "social": "A firmer sense of self and more stable relationships. May feel pressure about results and the future.",
+    "tips": "Be a sounding board for future plans without steering them. Teach practical life skills: cooking, budgeting, booking own appointments."
+  },
+  "216": {
+    "title": "Eighteen years: new adult",
+    "summary": "Legally an adult in most countries, but development continues. Leaving school and perhaps home means big changes.",
+    "motor": "The body is fully or almost fully grown; some young men grow a little more. Physical performance approaches its peak.",
+    "cognitive": "The brain is still maturing, especially the areas for planning, judgment and impulse control. Learns quickly from new experience.",
+    "language": "Expresses and defends own opinions and learns the language of study and working life.",
+    "social": "Explores independence, relationships and identity. Still needs family as a safe base, in a new way.",
+    "tips": "Move from directing to advising: offer support when asked and let them own their decisions. Keep in touch regularly without checking up."
+  },
+  "228": {
+    "title": "19–20 years: exploring",
+    "summary": "Emerging adulthood: a time for trying out studies, work, places and relationships. Instability is normal at this stage.",
+    "motor": "Physical peak years begin: strength, speed and recovery are high. Habits around sleep, food, exercise and alcohol are formed.",
+    "cognitive": "Develops more nuanced thinking that accepts uncertainty and several perspectives. Planning and self-control keep improving.",
+    "language": "Refines professional and academic language and the ability to argue and negotiate.",
+    "social": "Builds own social network and deeper romantic relationships. Feelings of doubt and loneliness are common alongside the freedom.",
+    "tips": "Show confidence in their ability and be available without judging. Money and housing help is best combined with clear agreements."
+  },
+  "252": {
+    "title": "21–22 years: finding a direction",
+    "summary": "Choices about career, studies and relationships start to settle. Independence grows, financially and emotionally.",
+    "motor": "Body and physical capacity are at their peak. Lifestyle now lays the foundation for long-term health.",
+    "cognitive": "Judgment, long-term planning and emotional regulation become steadier. Develops expertise in chosen fields.",
+    "language": "Communicates confidently in professional settings and adjusts to different audiences.",
+    "social": "Relationships become more committed and equal. The relationship with parents turns more adult-to-adult.",
+    "tips": "Meet as adults: ask for their opinion and share your own experience without prescribing. Respect their choices of partner, work and lifestyle."
+  },
+  "276": {
+    "title": "23–25 years: settling into adulthood",
+    "summary": "The brain's maturation, especially of the prefrontal cortex, is largely complete around the mid-twenties. Identity and direction in life are clearer.",
+    "motor": "Physically fully mature. Bone mass reaches its peak in these years, supported by exercise and good nutrition.",
+    "cognitive": "Planning, risk assessment and impulse control reach adult levels. Decisions rest more on own values and experience.",
+    "language": "Has a mature command of language for work, relationships and society.",
+    "social": "A stable sense of identity and the ability to maintain long-term relationships and responsibilities. Many are establishing a career or family.",
+    "tips": "Your role is now companion and support. Enjoy the adult relationship you have built together."
+  }
+}

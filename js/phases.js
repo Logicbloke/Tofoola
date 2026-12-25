@@ -1,0 +1,38 @@
+// Developmental phases. start/end are ages in completed months (end exclusive).
+export const PHASES = [
+  {"id":"0","start":0,"end":1,"stage":"infant"},
+  {"id":"1","start":1,"end":2,"stage":"infant"},
+  {"id":"2","start":2,"end":3,"stage":"infant"},
+  {"id":"3","start":3,"end":4,"stage":"infant"},
+  {"id":"4","start":4,"end":6,"stage":"infant"},
+  {"id":"6","start":6,"end":8,"stage":"infant"},
+  {"id":"8","start":8,"end":10,"stage":"infant"},
+  {"id":"10","start":10,"end":12,"stage":"infant"},
+  {"id":"12","start":12,"end":15,"stage":"toddler"},
+  {"id":"15","start":15,"end":18,"stage":"toddler"},
+  {"id":"18","start":18,"end":21,"stage":"toddler"},
+  {"id":"21","start":21,"end":24,"stage":"toddler"},
+  {"id":"24","start":24,"end":30,"stage":"toddler"},
+  {"id":"30","start":30,"end":36,"stage":"toddler"},
+  {"id":"36","start":36,"end":48,"stage":"preschool"},
+  {"id":"48","start":48,"end":60,"stage":"preschool"},
+  {"id":"60","start":60,"end":72,"stage":"preschool"},
+  {"id":"72","start":72,"end":84,"stage":"school"},
+  {"id":"84","start":84,"end":96,"stage":"school"},
+  {"id":"96","start":96,"end":108,"stage":"school"},
+  {"id":"108","start":108,"end":120,"stage":"school"},
+  {"id":"120","start":120,"end":132,"stage":"school"},
+  {"id":"132","start":132,"end":144,"stage":"school"},
+  {"id":"144","start":144,"end":156,"stage":"teen"},
+  {"id":"156","start":156,"end":168,"stage":"teen"},
+  {"id":"168","start":168,"end":180,"stage":"teen"},
+  {"id":"180","start":180,"end":192,"stage":"teen"},
+  {"id":"192","start":192,"end":204,"stage":"teen"},
+  {"id":"204","start":204,"end":216,"stage":"teen"},
+  {"id":"216","start":216,"end":228,"stage":"adult"},
+  {"id":"228","start":228,"end":252,"stage":"adult"},
+  {"id":"252","start":252,"end":276,"stage":"adult"},
+  {"id":"276","start":276,"end":300,"stage":"adult"}
+];
+
+export const MAX_MONTHS = 300;

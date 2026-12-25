@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tofoola – Development from birth to 25</title>
+  <meta name="description" content="Enter a date of birth and see your child's age and developmental phase, from birth to 25. Available in Arabic, English, Swedish, French and Spanish.">
+  <meta name="theme-color" content="#fbf7f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#17161b" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Tofoola">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <img src="icons/icon.svg" alt="" width="36" height="36">
+      <div>
+        <h1>Tofoola</h1>
+        <p data-i18n="tagline">Development from birth to 25</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button type="button" id="install" class="btn small" data-i18n="install" hidden>Install</button>
+      <select id="lang" data-i18n-label="language" aria-label="Language"></select>
+    </div>
+  </header>
+
+  <main>
+    <nav id="children" class="children" hidden></nav>
+
+    <section id="welcome" class="welcome card" hidden>
+      <img src="icons/icon.svg" alt="" width="72" height="72">
+      <h2 data-i18n="welcomeTitle">Welcome to Tofoola</h2>
+      <p data-i18n="welcomeText"></p>
+      <button type="button" id="welcomeAdd" class="btn primary" data-i18n="addChild">Add child</button>
+    </section>
+
+    <section id="app" hidden>
+      <div class="hero card">
+        <p id="heroName" class="hero-name"></p>
+        <p id="heroAge" class="hero-age" aria-live="polite"></p>
+        <p id="heroSub" class="hero-sub"></p>
+        <p id="heroBorn" class="hero-born"></p>
+        <p id="heroNote" class="hero-note" hidden></p>
+      </div>
+
+      <div id="timeline" class="timeline"></div>
+
+      <div class="pager">
+        <button type="button" id="prev" class="arrow" data-i18n-label="prev" aria-label="Previous phase">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="pager-mid">
+          <span id="stageTag" class="stage-tag"></span>
+          <strong id="rangeLabel"></strong>
+          <small id="phaseCount"></small>
+        </div>
+        <button type="button" id="next" class="arrow" data-i18n-label="next" aria-label="Next phase">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+      <div class="today-row"><button type="button" id="todayBtn" class="btn small" data-i18n="today" hidden>Back to today</button></div>
+
+      <article id="phase" class="phase card" aria-live="polite"></article>
+    </section>
+
+    <p class="disclaimer" data-i18n="disclaimer"></p>
+  </main>
+
+  <dialog id="childDialog">
+    <form id="childForm" novalidate>
+      <h2 id="dialogTitle"></h2>
+      <label><span data-i18n="childName">Name</span>
+        <input id="childName" type="text" maxlength="40" autocomplete="off">
+      </label>
+      <label><span data-i18n="birthdate">Date of birth</span>
+        <input id="childBirth" type="date" required>
+      </label>
+      <p id="formError" class="error" role="alert" hidden></p>
+      <div class="dialog-actions">
+        <button type="button" id="removeChild" class="btn danger" data-i18n="remove" hidden>Remove</button>
+        <span class="spacer"></span>
+        <button type="button" id="cancelChild" class="btn" data-i18n="cancel">Cancel</button>
+        <button type="submit" class="btn primary" data-i18n="save">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

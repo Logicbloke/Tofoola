@@ -1,0 +1,299 @@
+{
+  "0": {
+    "title": "Nyfödd: den första tiden",
+    "summary": "De första veckorna handlar om att återhämta sig efter förlossningen, äta, sova och lära känna varandra. Beteendet styrs mest av reflexer, och bebisen skiljer ännu inte på dag och natt.",
+    "motor": "Rörelserna är ryckiga och styrs av reflexer: sökreflex, sugreflex, gripreflex och mororeflex (bebisen rycker till). Kan lyfta huvudet en kort stund i magläge och håller oftast händerna knutna.",
+    "cognitive": "Ser bäst på ungefär 20–30 cm avstånd, ungefär så långt som till ditt ansikte vid matning. Tycker bäst om ansikten och mönster med starka kontraster, och känner igen din röst och din doft.",
+    "language": "Kommunicerar genom att skrika, med olika skrik för hunger, obehag och trötthet. Rycker till eller tystnar vid ljud och vänder sig mot välbekanta röster.",
+    "social": "Blir lugn av att bli hållen, vaggad och pratad med i mjuk ton. Korta stunder av stilla vakenhet är bästa tillfället för ögonkontakt.",
+    "tips": "Mata när bebisen visar att den är hungrig, ha mycket hud mot hud-kontakt och låt bebisen ligga på mage korta stunder när du är med. Lägg alltid bebisen på rygg när den ska sova, och vila själv så fort du kan."
+  },
+  "1": {
+    "title": "De första leendena",
+    "summary": "Bebisen är vaken och uppmärksam längre stunder och börjar svara på din kontakt. Det första riktiga svarsleendet brukar komma vid omkring sex veckors ålder.",
+    "motor": "Håller upp huvudet några sekunder i magläge och rör armar och ben mjukare. Händerna öppnas allt oftare.",
+    "cognitive": "Följer ett ansikte eller en leksak med blicken en kort bit. Börjar känna igen rutiner och kan till exempel bli ivrig när det snart är dags för mat.",
+    "language": "Börjar jollra och göra mjuka vokalljud vid sidan av skriket. Reagerar på höga ljud och lyssnar när du pratar.",
+    "social": "Ler tillbaka mot dig och tittar intresserat på ditt ansikte. Kvällsoron är ofta som störst vid sex till åtta veckor och avtar sedan.",
+    "tips": "Prata, sjung och härma bebisens ljud så att ni får små samtal. Oroliga kvällar är vanliga i den här åldern; det hjälper att bära, vagga och turas om med en annan vuxen."
+  },
+  "2": {
+    "title": "Joller och upptäckten av händerna",
+    "summary": "Bebisen blir mer social och lättare att förstå sig på. Leendena kommer lätt och händerna blir en spännande upptäckt.",
+    "motor": "Lyfter huvud och bröst i magläge och sparkar kraftigt. Öppnar och knyter händerna och för dem till munnen.",
+    "cognitive": "Följer dig med blicken när du rör dig i rummet och studerar sina egna händer. Visar att det blir tråkigt genom att gnälla när inget nytt händer på en stund.",
+    "language": "Jollrar, gurglar och svarar på din röst med ljud. Vänder huvudet åt det håll ett ljud kommer ifrån.",
+    "social": "Ler mot människor för att få uppmärksamhet och tycker om att bli pratad med. Börjar kunna lugna sig själv en kort stund genom att suga på händerna.",
+    "tips": "Låt bebisen ligga på mage en stund varje dag på ett fast underlag och ha saker att titta på. Svara på bebisens ljud som om ni samtalar med varandra."
+  },
+  "3": {
+    "title": "Skratt och ivriga händer",
+    "summary": "En glad och nyfiken period. Bebisen skrattar, håller huvudet stadigt och börjar sträcka sig efter det som ser spännande ut.",
+    "motor": "Håller huvudet stadigt utan stöd och häver sig upp på underarmarna. Slår efter leksaker och kan hålla kvar en leksak som läggs i handen.",
+    "cognitive": "Känner igen välbekanta människor och föremål på avstånd. Använder ögon och händer tillsammans: tittar på en leksak och sträcker sig sedan efter den.",
+    "language": "Kluckar och skrattar, och jollrar med känsla och variation. Svarar med ljud när du pratar.",
+    "social": "Ler spontant, särskilt mot människor, och tycker om att leka. Kan börja gråta när leken tar slut.",
+    "tips": "Ge bebisen säkra saker med olika ytor att gripa om och smaka på. Börja med en enkel läggningsrutin: samma lugna moment i samma ordning varje kväll."
+  },
+  "4": {
+    "title": "Rullar runt och utforskar med munnen",
+    "summary": "Bebisen vill gärna utforska, och allt åker in i munnen. Bebisen börjar vända sig, och intresset för mat växer fram mot sex månaders ålder.",
+    "motor": "Rullar från mage till rygg och senare från rygg till mage. Sträcker sig med en hand, flyttar saker mellan händerna och sitter med stöd.",
+    "cognitive": "Utforskar saker genom att suga på dem, skaka dem och banka med dem. Är nyfiken på det som är utom räckhåll och tittar efter en leksak som har ramlat.",
+    "language": "Jollrar i ramsor av ljud som ”ba-ba” och tjuter av förtjusning. Reagerar på sitt namn vid omkring sex månader.",
+    "social": "Känner igen välbekanta ansikten och kan vara avvaktande mot främmande. Tycker om att titta sig i spegeln och att leka med dig.",
+    "tips": "Lämna aldrig bebisen ensam på en säng eller ett skötbord nu när den har börjat rulla runt. Vid omkring sex månader, när bebisen kan sitta med stöd och visar intresse för mat, kan ni börja med fast föda vid sidan av mjölken."
+  },
+  "6": {
+    "title": "Sitter och smakar",
+    "summary": "Att kunna sitta ger en helt ny utsikt över världen. Bebisen provar sin första mat, jollrar mycket och vet tydligt vilka som hör till familjen.",
+    "motor": "Sitter utan stöd och tar stöd på benen när du håller bebisen stående. Krafsar åt sig små saker med fingrarna.",
+    "cognitive": "Letar efter saker som är delvis gömda och tycker om att släppa saker för att se vad som händer. Börjar förstå att saker finns kvar även när de inte syns.",
+    "language": "Sätter ihop konsonanter och vokaler till joller som ”ma-ma” och ”da-da”, ännu utan betydelse. Förstår tonen i din röst.",
+    "social": "Rädsla för främmande kan visa sig, och bebisen vill helst vara hos dem den känner väl. Tycker om tittut och reagerar på andras känslor.",
+    "tips": "Bjud på olika sorters mjuk mat och låt bebisen känna på maten och äta själv. Gör golvet till en säker plats att röra sig på: sätt skydd på eluttagen och ta bort småsaker."
+  },
+  "8": {
+    "title": "På väg framåt",
+    "summary": "Många bebisar börjar krypa, åla eller hasa sig fram och drar sig upp till stående. Att skiljas från dig kan plötsligt bli svårt.",
+    "motor": "Sätter sig upp själv, kryper eller tar sig fram på sitt eget sätt och drar sig upp till stående. Plockar upp småsaker mellan tumme och pekfinger.",
+    "cognitive": "Hittar en leksak som du gömmer under en filt. Tittar på rätt bild eller person när du säger namnet.",
+    "language": "Jollrar i långa ramsor som låter som tal och härmar ljud och gester. Förstår ”nej” och sträcker upp armarna för att bli upplyft.",
+    "social": "Vill vara nära de vuxna den känner och kan gråta när du går. Har favoritleksaker och visar flera olika ansiktsuttryck.",
+    "tips": "Säg hej då kort och lugnt i stället för att smyga iväg; det bygger tillit. Säkra trappor, skåp och allt som går att dra ner."
+  },
+  "10": {
+    "title": "Längs möblerna mot de första stegen",
+    "summary": "Bebisen går längs möblerna, förstår mycket mer än den kan säga och kanske säger sitt första ord. Ettårsdagen närmar sig.",
+    "motor": "Går längs möblerna, kan stå själv en liten stund och kanske tar sina första steg. Lägger saker i en burk eller låda och tar ut dem igen.",
+    "cognitive": "Härmar gester, använder saker på rätt sätt, till exempel en mugg eller en borste, och följer enkla uppmaningar som ”ge mig den”.",
+    "language": "Vinkar hej då, skakar på huvudet för ”nej” och säger kanske ”mamma”, ”pappa” eller något annat ord med betydelse. Försöker upprepa ord som du säger.",
+    "social": "Visar tydligt vilka människor och saker den tycker bäst om och prövar hur du reagerar. Räcker dig en bok för att få höra en saga.",
+    "tips": "Sätt ord på det bebisen tittar eller pekar på, och läs bilderböcker varje dag. Erbjud plockmat och en mugg; det är normalt att börja gå när som helst mellan 9 och 18 månaders ålder."
+  },
+  "12": {
+    "title": "Första stegen och första orden",
+    "summary": "Nu är bebisen ett litet barn. När barn börjar gå och säga sina första ord varierar mycket, och nyfikenheten tar aldrig slut.",
+    "motor": "Står själv och tar steg, ofta bredbent och vingligt. Staplar två klossar och äter själv med fingrarna.",
+    "cognitive": "Utforskar genom att skaka, banka och kasta, och hittar lätt gömda saker. Härmar det du gör, som att prata i telefon.",
+    "language": "Säger ett till tre ord utöver ”mamma” och ”pappa” och förstår många fler. Pekar för att be om något eller för att visa dig något.",
+    "social": "Visar ömhet med kramar och pussar och klappar händerna av förtjusning. Kan vara blyg inför främmande och hålla sig nära dig i nya situationer.",
+    "tips": "Låt barnet gå barfota inomhus och öva på säkert underlag. Berätta vad du gör med korta, enkla meningar."
+  },
+  "15": {
+    "title": "Liten upptäckare",
+    "summary": "När barnet går blir händerna fria, och barnet vill bära, klättra och prova allt. Den egna viljan börjar märkas.",
+    "motor": "Går bra, börjar springa lite stelt och klättrar upp på möbler. Klottrar, dricker ur mugg och försöker använda sked.",
+    "cognitive": "Vet vad vardagssaker används till och pekar på en kroppsdel. Följer en enkel uppmaning utan att du visar med gester.",
+    "language": "Använder flera enstaka ord och skakar på huvudet för ”nej”. Pekar för att visa dig något spännande och dela upplevelsen.",
+    "social": "Härmar andra barn och vuxna och visar dig sina leksaker. De första utbrotten kommer när viljan är större än förmågan.",
+    "tips": "Låt barnet välja mellan två saker, så blir det färre strider. Behåll lugnet vid utbrott: sätt ord på känslan och stå fast vid gränsen."
+  },
+  "18": {
+    "title": "Kan själv!",
+    "summary": "Drivkraften att klara sig själv är stark och orden börjar bli fler. Låtsasleken tar sin början.",
+    "motor": "Springer, sparkar boll och går uppför trappsteg med stöd. Bygger torn av tre eller fyra klossar och hjälper till att ta av sig kläderna.",
+    "cognitive": "Börjar med enkel låtsaslek, som att mata en docka. Löser små problem genom att prova sig fram och sorterar former.",
+    "language": "Säger tio till tjugo ord eller fler och lär sig nya varje vecka. Pekar på bilder i en bok när du säger vad de föreställer.",
+    "social": "Säger ofta ”nej”, ger sig iväg för att utforska men kollar att du finns i närheten. Leker bredvid andra barn snarare än tillsammans med dem.",
+    "tips": "Låt barnet hjälpa till med små sysslor, även om det tar längre tid. Håll fast vid förutsägbara rutiner; de ger trygghet när känslorna svallar."
+  },
+  "21": {
+    "title": "Ordexplosion",
+    "summary": "Ordförrådet växer snabbt och två ord sätts ihop till små meningar. Känslorna är stora och självkontrollen ännu liten.",
+    "motor": "Springer smidigare, hoppar jämfota och kastar boll med överarmskast. Vänder blad ett i taget och äter bra med sked.",
+    "cognitive": "Leker med mer än en leksak åt gången och börjar sortera efter form och färg. Kommer ihåg var saker ska vara.",
+    "language": "Sätter ihop två ord, som ”mer mjölk”, och kan omkring femtio ord eller fler. Säger vad välbekanta saker och bilder heter.",
+    "social": "Märker när någon annan har slagit sig eller är ledsen och försöker kanske trösta. Trots och utbrott är vanligt och normalt.",
+    "tips": "Läs tillsammans varje dag och bygg ut det barnet säger: ”Bil!” – ”Ja, en stor röd bil.” Förvarna innan det är dags att byta aktivitet."
+  },
+  "24": {
+    "title": "Två år: en egen vilja",
+    "summary": "Tvååringen vill bestämma och göra saker själv, men behöver fortfarande ha dig nära. Språket räcker nu till riktiga små samtal.",
+    "motor": "Klättrar, springer och sparkar med säkerhet och går uppför trappor. Äter med sked, öppnar dörrar med handtaget och börjar ta av sig kläderna.",
+    "cognitive": "Följer uppmaningar i två steg och tycker om enkla pussel. Låtsasleken blir rikare, med små berättelser.",
+    "language": "Pratar i meningar med två till tre ord och använder ”jag” och ”min”. De som känner barnet förstår ungefär hälften av det barnet säger.",
+    "social": "Blir uppspelt av andra barn men har svårt att dela med sig. Pendlar snabbt mellan att vilja klara sig själv och att behöva tröst.",
+    "tips": "Sätt några få tydliga gränser som ni håller fast vid, och beröm det som går bra. Många barn visar att de är redo att sluta med blöja någon gång mellan två och tre år; följ ditt barns signaler."
+  },
+  "30": {
+    "title": "Frågornas tid",
+    "summary": "Fantasin tar fart och frågorna börjar komma. Leken med andra barn blir sakta mer av ett samspel.",
+    "motor": "Hoppar ner från ett lågt trappsteg, trampar på trehjuling och går på tå. Ritar streck och cirklar och trär stora pärlor.",
+    "cognitive": "Förstår ”samma” och ”olika”, kan namnet på några färger och sorterar saker. Leker låtsaslekar med roller.",
+    "language": "Använder meningar med tre eller fler ord och ställer frågor med ”vad” och ”var”. Har ett ordförråd på flera hundra ord.",
+    "social": "Börjar kunna turas om med lite hjälp och visar många olika känslor. Kan börja bli rädd för saker, till exempel mörker.",
+    "tips": "Ta rädslorna på allvar och trösta utan långa förklaringar. Ge tid för fri lek, helst utomhus varje dag."
+  },
+  "36": {
+    "title": "Tre år: fantasi och kompisar",
+    "summary": "En pratglad och fantasifull ålder. Barnet leker med andra, berättar små historier och klarar mer av vardagen på egen hand.",
+    "motor": "Springer och klättrar lätt, trampar på trehjuling och går uppför trappor med växelvisa steg. Ritar en cirkel och äter med gaffel.",
+    "cognitive": "Lägger pussel med tre eller fyra bitar, förstår vad ”två” betyder och vet vad som är ”mitt” och ”ditt”. Blandar fantasi och verklighet.",
+    "language": "Pratar i meningar som även främmande för det mesta förstår, och frågar ”varför” hela tiden. Kan säga sitt namn och sin ålder.",
+    "social": "Leker med andra barn, turas om och bryr sig om en kompis som gråter. Har lättare att skiljas från föräldrarna.",
+    "tips": "Svara tålmodigt på alla frågor och ställ några tillbaka. Begränsa skärmtiden och ge utrymme för låtsaslek och lekkamrater."
+  },
+  "48": {
+    "title": "Fyra år: berättelser och regler",
+    "summary": "Fyraåringar är fulla av energi, berättelser och åsikter. Regler i lekar och spel blir intressanta, och kompisarna betyder mer.",
+    "motor": "Hoppar och står på ett ben, fångar en studsande boll och häller upp dryck själv. Klipper med sax och ritar en människa med några kroppsdelar.",
+    "cognitive": "Kan namnet på flera färger och siffror, förstår vad det innebär att räkna och börjar få grepp om tid. Gissar vad som ska hända härnäst i en saga.",
+    "language": "Berättar historier och återger i hela meningar vad som har hänt under dagen. Sjunger sånger och kan ramsor utantill.",
+    "social": "Leker hellre med andra än ensam och samarbetar i lekar. Kan ofta ännu inte skilja på vad som är på riktigt och vad som är på låtsas.",
+    "tips": "Spela enkla sällskapsspel för att öva på att turas om, vinna och förlora. Låt barnet klä på sig, tvätta händerna och hjälpa till i köket på egen hand."
+  },
+  "60": {
+    "title": "Fem år: redo för skolan",
+    "summary": "Mer harmonisk och mån om att vara till lags. Barnet följer regler, har riktiga kompisar och är nyfiket på bokstäver och siffror.",
+    "motor": "Hoppar hopsasteg, slår kullerbyttor och kan kanske cykla. Skriver några bokstäver, ritar figurer som går att känna igen och klarar toalettbesöken själv.",
+    "cognitive": "Räknar tio eller fler föremål, känner till vardagliga saker som pengar och mat, och kan koncentrera sig längre på en uppgift.",
+    "language": "Talar tydligt i längre meningar, kan prata om det som ska hända och berättar en enkel historia. Kan sitt namn och sin adress.",
+    "social": "Vill vara som kompisarna och göra dem glada. Går lättare med på regler och skiljer på verklighet och låtsas.",
+    "tips": "Läs högt varje dag och lek med rim, bokstäver och siffror utan krav. Tillräckligt med sömn och utelek förbereder bättre för skolan än att traggla."
+  },
+  "72": {
+    "title": "Sex år: skolstart",
+    "summary": "Skolan för med sig nya rutiner, krav och kompisar. Nu börjar barnet lära sig läsa och skriva på allvar.",
+    "motor": "Har god balans och koordination; lär sig cykla, simma eller hoppa hopprep. Knyter skorna och skriver bokstäver och siffror. De första mjölktänderna lossnar.",
+    "cognitive": "Börjar läsa och räkna enkla tal, och förstår i vilken ordning saker händer. Tänkandet är fortfarande konkret och utgår från egna erfarenheter.",
+    "language": "Har ett stort ordförråd och använder för det mesta rätt grammatik. Tycker om skämt och gåtor och kan förklara vad som hände och varför.",
+    "social": "Vill vara omtyckt av kompisar och lärare och är känslig för kritik. Har stark känsla för rättvisa, även om det fortfarande är svårt att förlora.",
+    "tips": "Håll morgnar och kvällar förutsägbara och se till att barnet får tio till elva timmars sömn. Visa intresse för skolan utan att bara fokusera på resultat."
+  },
+  "84": {
+    "title": "Sju år: tänker efter",
+    "summary": "En mer eftertänksam och allvarlig ålder. Barnet resonerar mer logiskt och jämför sig med andra.",
+    "motor": "Rörelserna blir mer precisa och handstilen stadigare. Tycker om att öva på färdigheter som bollspel, dans eller klättring.",
+    "cognitive": "Läser med bättre flyt, förstår tid och enkel logik, och planerar framåt. Kan inse att andra kan tänka annorlunda.",
+    "language": "Beskriver upplevelser och känslor i detalj och följer längre instruktioner. Börjar läsa för nöjes skull.",
+    "social": "Vänskaperna blir stabilare, ofta med barn av samma kön. Kan vara självkritisk och oroa sig för att göra fel.",
+    "tips": "Beröm ansträngning och uthållighet snarare än talang. Ge barnet små, återkommande ansvarsuppgifter hemma."
+  },
+  "96": {
+    "title": "Åtta år: kunnande och kompisar",
+    "summary": "Åttaåringar vill kunna saker och höra till. Fritidsintressen, samlingar och bästisar är viktiga.",
+    "motor": "Styrka och uthållighet ökar, och färdigheterna i idrott och pyssel och slöjd blir bättre. Använder verktyg och instrument med allt större kontroll.",
+    "cognitive": "Tänker logiskt kring konkreta saker, ordnar och sorterar. Hanterar pengar och tid, och kan koncentrera sig längre.",
+    "language": "Läser nu för att lära, inte bara för att lära sig läsa. Uttrycker åsikter, argumenterar för sin sak och förstår ordlekar.",
+    "social": "Det är viktigt att höra till gruppen, och jämförelser med jämnåriga formar självbilden. Förstår andras synsätt bättre.",
+    "tips": "Stötta ett eller två intressen utan att schemat blir för fullt. Prata öppet om vänskap, retande och vad som är rättvist."
+  },
+  "108": {
+    "title": "Nio år: växande självständighet",
+    "summary": "Ett steg mot självständighet. Kompisarna får större inflytande och barnet vill vara med och bestämma mer; de första tecknen på pubertet kan visa sig, särskilt hos flickor.",
+    "motor": "Koordination och reaktionsförmåga är väl utvecklade. Barnet växer i jämn takt; några börjar få en tillväxtspurt.",
+    "cognitive": "Planerar och genomför längre projekt och funderar över orsak och verkan. Utvecklar egna intressen och blir expert på sina områden.",
+    "language": "Läser längre böcker och skriver sammanhängande texter. Använder språket för att förhandla, övertyga och skämta.",
+    "social": "Kompisar och lojalitet är mycket viktigt, och grupptrycket börjar märkas. Samvetet och känslan för rätt och fel blir starkare.",
+    "tips": "Prata om kroppens förändringar innan de kommer. Kom överens om regler för skärmar och mobil tillsammans och förklara varför de behövs."
+  },
+  "120": {
+    "title": "Tio år: på tröskeln till puberteten",
+    "summary": "Barndomens sista etapp. Många flickor och en del pojkar kommer in i puberteten, och barnen blir mer medvetna om sig själva och sin kropp.",
+    "motor": "Flickor börjar ofta växa snabbt, och brösten kan börja utvecklas. Motoriken förfinas och den fysiska förmågan skiljer sig mycket mellan olika barn.",
+    "cognitive": "Klarar mer komplicerat skolarbete, planerar och tar ansvar. Börjar tänka mer abstrakt.",
+    "language": "Förstår ironi och bildliga uttryck och anpassar språket efter den som lyssnar. Kan sammanfatta och argumentera i skrift.",
+    "social": "Nära vänskaper fördjupas, och det betyder mycket att höra till gruppen. Vill ha mer för sig själv och tycker lättare att saker är pinsamma.",
+    "tips": "Respektera det växande behovet av att få vara i fred, men finns kvar till hands. Ge ärlig och lugn information om puberteten, internet och säkerhet."
+  },
+  "132": {
+    "title": "Elva år: mellan barn och tonåring",
+    "summary": "En mellantid: barnslig ena stunden och tonåring nästa. Kropp och humör förändras.",
+    "motor": "Puberteten är i gång för många: tillväxtspurt, kroppsbehåring och, för många flickor, den första mensen någon gång mellan tio och femton år. Pojkarnas förändringar börjar ofta nu.",
+    "cognitive": "Det abstrakta tänkandet utvecklas: barnet resonerar om möjligheter och ifrågasätter regler. Det kan fortfarande vara svårt att hålla ordning och planera.",
+    "language": "Diskuterar och argumenterar mer nyanserat och har gärna ett eget slangspråk med kompisarna.",
+    "social": "Humörsvängningar och en starkare självmedvetenhet är vanligt. Kompisarnas åsikter väger tungt, men ditt stöd betyder fortfarande mest.",
+    "tips": "Lyssna mer än du förmanar och välj vilka strider som är värda att ta. Värna om sömnen, den dagliga rörelsen och de gemensamma måltiderna."
+  },
+  "144": {
+    "title": "Tolv år: de tidiga tonåren",
+    "summary": "Tonårstiden börjar. Kroppen förändras snabbt, samtidigt som barnet söker sin identitet och får ett starkare behov av att passa in.",
+    "motor": "Kroppen växer snabbt och ojämnt, vilket kan göra rörelserna klumpiga ett tag. Flickor har ofta kommit långt i puberteten; pojkarna är i början.",
+    "cognitive": "Tänker mer abstrakt och kritiskt, men omdömet är fortfarande omoget när känslorna är starka eller när kompisarna trycker på.",
+    "language": "Argumenterar skickligt och pratar kanske mindre hemma och mer med kompisarna, även på nätet.",
+    "social": "Är mycket medveten om sitt utseende och om vad andra tycker. Vill ha mer självständighet och testar gränser.",
+    "tips": "Ha kvar tydliga regler, men förklara dem och var beredd att förhandla. Lär känna kompisarna och de platser på nätet där barnet är, och var nyfiken snarare än kontrollerande."
+  },
+  "156": {
+    "title": "Tretton år: att hitta sin plats",
+    "summary": "En känslig och intensiv ålder. Kompisarna står i centrum och känslorna kan svänga snabbt.",
+    "motor": "Pojkar börjar oftast växa snabbt och kommer i målbrottet; många flickor har fått mens. Dygnsrytmen förskjuts så att tonåringen blir trött senare.",
+    "cognitive": "Reflekterar över sig själv och andra och funderar på rättvisa och värderingar. Förmågan att bedöma risker håller fortfarande på att utvecklas.",
+    "language": "Uttrycker sina åsikter med större skärpa. Humor, sarkasm och gruppens eget språk visar vem man hör ihop med.",
+    "social": "Kan dra sig undan hemma och vara mycket social med jämnåriga. Självkänslan är skör och påverkas lätt av jämförelser och sociala medier.",
+    "tips": "Ta det inte personligt när tonåringen drar sig undan; erbjud tid tillsammans utan krav. Tonåringar behöver åtta till tio timmars sömn; kom överens om skärmfria nätter."
+  },
+  "168": {
+    "title": "Fjorton år: testar gränser",
+    "summary": "Längtan efter självständighet växer. Tonåringen ifrågasätter vuxna, provar olika stilar och åsikter och vill bestämma mer själv.",
+    "motor": "Pojkar växer snabbt och får mer muskler; de flesta flickor närmar sig sin vuxna längd. Aptiten och sömnbehovet är stora.",
+    "cognitive": "Resonerar hypotetiskt och planerar bättre, men hjärnans belöningssystem gör risker lockande, särskilt tillsammans med kompisar.",
+    "language": "Diskuterar principer och kan försvara en ståndpunkt med argument. Mycket av kommunikationen sker digitalt.",
+    "social": "Kompisgänget och de första förälskelserna är viktiga. Konflikter med föräldrarna om frihet är vanliga.",
+    "tips": "Ge frihet steg för steg i utbyte mot ansvar. Prata öppet om alkohol, sexualitet, samtycke och livet på nätet innan situationerna uppstår."
+  },
+  "180": {
+    "title": "Femton år: identiteten formas",
+    "summary": "Identiteten tar form: vem är jag, och vad står jag för? Intressena fördjupas och relationerna blir mer allvarliga.",
+    "motor": "De flesta flickor har vuxit färdigt; pojkar fortsätter att bli längre och starkare. Kroppsuppfattningen kan vara ett bekymmer för både flickor och pojkar.",
+    "cognitive": "Funderar på framtiden, ideal och samhället. Kan planera och plugga på egen hand, men motivationen går upp och ner.",
+    "language": "Formulerar komplicerade tankar i tal och skrift och anpassar stilen efter situationen.",
+    "social": "Närmare och mer förtroliga vänskaper och kanske de första kärleksrelationerna. Har ett starkt behov av att bli respekterad som egen person.",
+    "tips": "Visa intresse för tonåringens tankar och ta dem på allvar, även när du inte håller med. Var uppmärksam på långvarig nedstämdhet, ångest eller förändrade matvanor, och sök hjälp tidigt."
+  },
+  "192": {
+    "title": "Sexton år: mer frihet, mer ansvar",
+    "summary": "En säkrare och mer självständig tonåring. Skolval, första jobb och större frihet för med sig nytt ansvar.",
+    "motor": "Flickor är nästan fysiskt färdigutvecklade och pojkar är på god väg. Styrka, uthållighet och koordination ligger nära vuxen nivå.",
+    "cognitive": "Blir bättre på att väga konsekvenser och sätta upp mål. Impulskontrollen mognar fortfarande, särskilt i spännande situationer.",
+    "language": "Diskuterar abstrakta ämnen som politik, etik och framtiden på djupet.",
+    "social": "Relationerna blir mer ömsesidiga, och förhållandet till föräldrarna blir ofta lugnare. Utvecklar egna värderingar, som ibland skiljer sig från familjens.",
+    "tips": "Låt tonåringen vara med i verkliga beslut om pengar, studier och sådant som rör familjen. Kom överens om tydliga regler för fester, resor och trafiksäkerhet."
+  },
+  "204": {
+    "title": "Sjutton år: blicken framåt",
+    "summary": "På gränsen till vuxenlivet. Tankarna går till utbildning, arbete och livet efter skolan, med både förväntan och oro.",
+    "motor": "De flesta har nått eller nästan nått sin vuxna längd. Sömnbehovet är fortfarande stort trots ett fullt schema.",
+    "cognitive": "Planerar längre fram och reflekterar över sina styrkor och svagheter. Klarar komplicerade resonemang och självständiga studier.",
+    "language": "Kommunicerar på ett vuxet sätt med olika människor, som lärare, arbetsgivare och myndigheter.",
+    "social": "En stadigare självbild och stabilare relationer. Kan känna press kring resultat och framtiden.",
+    "tips": "Var ett bollplank för framtidsplanerna utan att styra dem. Lär ut praktiska saker som behövs i livet: laga mat, göra en budget och boka sina egna tider."
+  },
+  "216": {
+    "title": "Arton år: ny som vuxen",
+    "summary": "Myndig enligt lagen i de flesta länder, men utvecklingen fortsätter. Att sluta skolan och kanske flytta hemifrån innebär stora förändringar.",
+    "motor": "Kroppen är färdigvuxen eller nästan färdigvuxen; en del unga män växer lite till. Den fysiska prestationsförmågan närmar sig sin topp.",
+    "cognitive": "Hjärnan mognar fortfarande, särskilt de delar som styr planering, omdöme och impulskontroll. Lär sig snabbt av nya erfarenheter.",
+    "language": "Uttrycker och försvarar sina åsikter och lär sig det språk som används i studier och arbetsliv.",
+    "social": "Utforskar självständighet, relationer och identitet. Behöver fortfarande familjen som en trygg bas, på ett nytt sätt.",
+    "tips": "Gå från att bestämma till att ge råd: erbjud stöd när du blir tillfrågad och låt den unga vuxna äga sina egna beslut. Håll regelbunden kontakt utan att kontrollera."
+  },
+  "228": {
+    "title": "19–20 år: en tid att utforska",
+    "summary": "På väg in i vuxenlivet: en tid för att prova studier, arbete, platser och relationer. Det är normalt att tillvaron är ostadig i den här fasen.",
+    "motor": "De fysiskt starkaste åren börjar: styrka, snabbhet och återhämtning är på topp. Vanor kring sömn, mat, träning och alkohol grundläggs.",
+    "cognitive": "Utvecklar ett mer nyanserat tänkande som rymmer osäkerhet och flera perspektiv. Planering och självkontroll fortsätter att bli bättre.",
+    "language": "Förfinar sitt yrkesspråk och akademiska språk och förmågan att argumentera och förhandla.",
+    "social": "Bygger ett eget socialt nätverk och djupare kärleksrelationer. Tvivel och ensamhet är vanliga känslor vid sidan av friheten.",
+    "tips": "Visa att du litar på deras förmåga och finns till hands utan att döma. Hjälp med pengar och boende fungerar bäst tillsammans med tydliga överenskommelser."
+  },
+  "252": {
+    "title": "21–22 år: att hitta en riktning",
+    "summary": "Valen kring yrke, studier och relationer börjar falla på plats. Självständigheten växer, både ekonomiskt och känslomässigt.",
+    "motor": "Kroppen och den fysiska förmågan är på topp. Livsstilen lägger nu grunden för hälsan på lång sikt.",
+    "cognitive": "Omdöme, långsiktig planering och förmågan att hantera känslor blir stadigare. Bygger upp expertkunskap inom de områden de har valt.",
+    "language": "Kommunicerar säkert i yrkessammanhang och anpassar sig efter olika mottagare.",
+    "social": "Relationerna blir mer förpliktande och jämlika. Förhållandet till föräldrarna blir mer en relation mellan vuxna.",
+    "tips": "Möt varandra som vuxna: fråga vad de tycker och dela med dig av dina erfarenheter utan att tala om vad de ska göra. Respektera deras val av partner, arbete och livsstil."
+  },
+  "276": {
+    "title": "23–25 år: hemmastadd i vuxenlivet",
+    "summary": "Hjärnans mognad, särskilt i pannloben (prefrontala cortex), är i stort sett klar vid omkring 25 års ålder. Identiteten och riktningen i livet är tydligare.",
+    "motor": "Fysiskt fullt utvecklad. Benmassan når sin topp under de här åren, med hjälp av träning och bra kost.",
+    "cognitive": "Planering, riskbedömning och impulskontroll når vuxen nivå. Besluten vilar mer på egna värderingar och erfarenheter.",
+    "language": "Har ett moget språk för arbete, relationer och samhällsliv.",
+    "social": "En stabil identitet och förmåga att ta hand om långvariga relationer och åtaganden. Många håller på att etablera sig i yrkeslivet eller bilda familj.",
+    "tips": "Din roll är nu att vara följeslagare och stöd. Gläd dig åt den vuxna relation ni har byggt tillsammans."
+  }
+}
